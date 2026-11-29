@@ -3651,17 +3651,6 @@
     "unit": "%",
     "worse": false
   },
-  "JP|Large Retailer Sales|2026-08-30": {
-    "actual": "1.4",
-    "better": false,
-    "consensus": "",
-    "country": "JP",
-    "date": "2026-08-30",
-    "indicator": "Large Retailer Sales",
-    "previous": "-1",
-    "unit": "%",
-    "worse": false
-  },
   "JP|Large Retailer Sales|2026-09-29": {
     "actual": "1",
     "better": false,
@@ -3706,17 +3695,6 @@
     "unit": "%",
     "worse": false
   },
-  "JP|Retail Trade s.a|2026-08-30": {
-    "actual": "2.4",
-    "better": false,
-    "consensus": "",
-    "country": "JP",
-    "date": "2026-08-30",
-    "indicator": "Retail Trade s.a",
-    "previous": "-4.1",
-    "unit": "%",
-    "worse": false
-  },
   "JP|Retail Trade s.a|2026-09-29": {
     "actual": "-1.2",
     "better": false,
@@ -3736,17 +3714,6 @@
     "date": "2026-10-29",
     "indicator": "Retail Trade s.a",
     "previous": "-1.2",
-    "unit": "%",
-    "worse": false
-  },
-  "JP|Retail Trade|2026-08-30": {
-    "actual": "4",
-    "better": true,
-    "consensus": "3",
-    "country": "JP",
-    "date": "2026-08-30",
-    "indicator": "Retail Trade",
-    "previous": "0.5",
     "unit": "%",
     "worse": false
   },
