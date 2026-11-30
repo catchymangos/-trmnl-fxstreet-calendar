@@ -164,6 +164,17 @@
     "unit": "%",
     "worse": false
   },
+  "AU|TD-MI Inflation Gauge|2026-11-30": {
+    "actual": "4.3",
+    "better": false,
+    "consensus": "",
+    "country": "AU",
+    "date": "2026-11-30",
+    "indicator": "TD-MI Inflation Gauge",
+    "previous": "4.9",
+    "unit": "%",
+    "worse": false
+  },
   "AU|Trade Balance|2026-11-05": {
     "actual": "2826.0",
     "better": true,
@@ -252,6 +263,17 @@
     "unit": "",
     "worse": true
   },
+  "CA|GDP|2026-11-30": {
+    "actual": "-0.3",
+    "better": false,
+    "consensus": "-0.1",
+    "country": "CA",
+    "date": "2026-11-30",
+    "indicator": "GDP",
+    "previous": "0.0",
+    "unit": "%",
+    "worse": true
+  },
   "CA|Ivey Purchasing Managers Index s.a|2026-11-06": {
     "actual": "58.3",
     "better": true,
@@ -326,6 +348,17 @@
     "date": "2026-11-03",
     "indicator": "CPI",
     "previous": "0.0",
+    "unit": "%",
+    "worse": false
+  },
+  "CH|GDP|2026-11-30": {
+    "actual": "-0.1",
+    "better": false,
+    "consensus": "",
+    "country": "CH",
+    "date": "2026-11-30",
+    "indicator": "GDP",
+    "previous": "1.9",
     "unit": "%",
     "worse": false
   },
@@ -417,6 +450,17 @@
     "unit": "",
     "worse": false
   },
+  "CN|Manufacturing PMI|2026-11-30": {
+    "actual": "49.4",
+    "better": false,
+    "consensus": "49.5",
+    "country": "CN",
+    "date": "2026-11-30",
+    "indicator": "Manufacturing PMI",
+    "previous": "49.3",
+    "unit": "",
+    "worse": true
+  },
   "CN|PPI|2026-11-09": {
     "actual": "5.7",
     "better": true,
@@ -470,6 +514,17 @@
     "indicator": "Trade Balance",
     "previous": "905.97",
     "unit": "",
+    "worse": true
+  },
+  "DE|CPI|2026-11-30": {
+    "actual": "-0.5",
+    "better": false,
+    "consensus": "-0.3",
+    "country": "DE",
+    "date": "2026-11-30",
+    "indicator": "CPI",
+    "previous": "-0.2",
+    "unit": "%",
     "worse": true
   },
   "DE|Employment Change|2026-11-27": {
@@ -582,6 +637,17 @@
     "unit": "%",
     "worse": false
   },
+  "DE|Inflation|2026-11-30": {
+    "actual": "-0.6",
+    "better": false,
+    "consensus": "-0.5",
+    "country": "DE",
+    "date": "2026-11-30",
+    "indicator": "Inflation",
+    "previous": "-0.1",
+    "unit": "%",
+    "worse": true
+  },
   "DE|Manufacturing PMI|2026-11-02": {
     "actual": "54.2",
     "better": false,
@@ -623,6 +689,17 @@
     "date": "2026-11-02",
     "indicator": "Retail Sales",
     "previous": "1.3",
+    "unit": "%",
+    "worse": true
+  },
+  "DE|Retail Sales|2026-11-30": {
+    "actual": "0.5",
+    "better": false,
+    "consensus": "1.6",
+    "country": "DE",
+    "date": "2026-11-30",
+    "indicator": "Retail Sales",
+    "previous": "-2.0",
     "unit": "%",
     "worse": true
   },
@@ -989,6 +1066,17 @@
     "unit": "",
     "worse": false
   },
+  "IN|GDP|2026-11-30": {
+    "actual": "7.9",
+    "better": true,
+    "consensus": "7.6",
+    "country": "IN",
+    "date": "2026-11-30",
+    "indicator": "GDP",
+    "previous": "7.8",
+    "unit": "%",
+    "worse": false
+  },
   "IN|HSBC Composite PMI|2026-11-04": {
     "actual": "56.2",
     "better": false,
@@ -1065,6 +1153,17 @@
     "previous": "5.6",
     "unit": "%",
     "worse": false
+  },
+  "IT|CPI|2026-11-30": {
+    "actual": "5.6",
+    "better": false,
+    "consensus": "5.6",
+    "country": "IT",
+    "date": "2026-11-30",
+    "indicator": "CPI",
+    "previous": "5.6",
+    "unit": "%",
+    "worse": true
   },
   "IT|Manufacturing PMI|2026-11-02": {
     "actual": "49.4",
@@ -1151,6 +1250,39 @@
     "date": "2026-11-05",
     "indicator": "Labor Cash Earnings",
     "previous": "3.8",
+    "unit": "%",
+    "worse": false
+  },
+  "JP|Large Retailer Sales|2026-11-29": {
+    "actual": "2.0",
+    "better": false,
+    "consensus": "",
+    "country": "JP",
+    "date": "2026-11-29",
+    "indicator": "Large Retailer Sales",
+    "previous": "2.0",
+    "unit": "%",
+    "worse": false
+  },
+  "JP|Retail Trade s.a|2026-11-29": {
+    "actual": "1.8",
+    "better": false,
+    "consensus": "",
+    "country": "JP",
+    "date": "2026-11-29",
+    "indicator": "Retail Trade s.a",
+    "previous": "-0.7",
+    "unit": "%",
+    "worse": false
+  },
+  "JP|Retail Trade|2026-11-29": {
+    "actual": "3.6",
+    "better": false,
+    "consensus": "",
+    "country": "JP",
+    "date": "2026-11-29",
+    "indicator": "Retail Trade",
+    "previous": "2.3",
     "unit": "%",
     "worse": false
   },
@@ -1712,6 +1844,17 @@
     "date": "2026-11-05",
     "indicator": "Challenger Job Cuts",
     "previous": "43.281",
+    "unit": "",
+    "worse": false
+  },
+  "US|Chicago PMI|2026-11-30": {
+    "actual": "57.4",
+    "better": true,
+    "consensus": "55.0",
+    "country": "US",
+    "date": "2026-11-30",
+    "indicator": "Chicago PMI",
+    "previous": "55.3",
     "unit": "",
     "worse": false
   },
