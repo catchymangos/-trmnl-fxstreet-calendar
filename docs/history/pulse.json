@@ -2007,14 +2007,14 @@
     "week": "2026-W48"
   },
   "2026-W49": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "rows": {
       "AU": {
         "driver": "Consumer Price Index (YoY)",
         "driver_dir": 1,
-        "n": 2,
+        "n": 3,
         "tone": 1.0,
-        "weight": 5.3
+        "weight": 6.1
       },
       "CA": {
         "driver": "Gross Domestic Product Annualized",
@@ -2023,33 +2023,40 @@
         "tone": 0.084,
         "weight": 8.3
       },
+      "CH": {
+        "driver": "Real Retail Sales (YoY)",
+        "driver_dir": 1,
+        "n": 1,
+        "tone": 1.0,
+        "weight": 1.8
+      },
       "CN": {
         "driver": "NBS Manufacturing PMI",
         "driver_dir": -1,
-        "n": 2,
-        "tone": 0.0,
-        "weight": 5.4
+        "n": 3,
+        "tone": 0.333,
+        "weight": 8.1
       },
       "DE": {
         "driver": "Consumer Price Index (MoM)",
         "driver_dir": -1,
-        "n": 11,
-        "tone": -0.877,
-        "weight": 26.0
+        "n": 9,
+        "tone": -0.858,
+        "weight": 25.4
       },
       "EMU": {
-        "driver": "Economic Sentiment Indicator",
+        "driver": "Core Harmonized Index of Consumer Prices (YoY)",
         "driver_dir": -1,
-        "n": 1,
+        "n": 4,
         "tone": -1.0,
-        "weight": 0.8
+        "weight": 14.3
       },
       "ES": {
         "driver": "Harmonized Index of Consumer Prices (YoY)",
         "driver_dir": -1,
-        "n": 1,
+        "n": 2,
         "tone": -1.0,
-        "weight": 3.0
+        "weight": 4.8
       },
       "FR": {
         "driver": "Consumer Price Index (EU norm) (YoY)",
@@ -2061,16 +2068,16 @@
       "IN": {
         "driver": "Gross Domestic Product Quarterly (YoY)",
         "driver_dir": 1,
-        "n": 1,
+        "n": 2,
         "tone": 1.0,
-        "weight": 3.0
+        "weight": 4.8
       },
       "IT": {
         "driver": "Consumer Price Index (YoY)",
         "driver_dir": -1,
-        "n": 1,
-        "tone": -1.0,
-        "weight": 3.0
+        "n": 4,
+        "tone": 0.444,
+        "weight": 10.8
       },
       "JP": {
         "driver": "Tokyo CPI ex Food, Energy (YoY)",
@@ -2082,9 +2089,9 @@
       "US": {
         "driver": "Core Personal Consumption Expenditures - Price Index (YoY)",
         "driver_dir": 1,
-        "n": 9,
-        "tone": 0.294,
-        "weight": 15.3
+        "n": 8,
+        "tone": 0.366,
+        "weight": 14.5
       }
     },
     "trends": {
@@ -2096,9 +2103,13 @@
         "dir": 0,
         "streak": 0
       },
+      "CH": {
+        "dir": 1,
+        "streak": 1
+      },
       "CN": {
-        "dir": 0,
-        "streak": 0
+        "dir": 1,
+        "streak": 1
       },
       "DE": {
         "dir": -1,
@@ -2121,7 +2132,7 @@
         "streak": 1
       },
       "IT": {
-        "dir": -1,
+        "dir": 1,
         "streak": 1
       },
       "JP": {

@@ -1297,6 +1297,17 @@
     "unit": "\u00a5",
     "worse": false
   },
+  "JP|Unemployment Rate|2026-11-30": {
+    "actual": "2.4",
+    "better": false,
+    "consensus": "2.4",
+    "country": "JP",
+    "date": "2026-11-30",
+    "indicator": "Unemployment Rate",
+    "previous": "2.4",
+    "unit": "%",
+    "worse": false
+  },
   "KR|Rate Decision|2026-11-26": {
     "actual": "3.25",
     "better": false,

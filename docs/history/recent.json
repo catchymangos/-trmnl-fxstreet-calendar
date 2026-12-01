@@ -1,15 +1,4 @@
 {
-  "AU|AiG Industry Index|2026-09-01": {
-    "actual": "-3.5",
-    "better": false,
-    "consensus": "",
-    "country": "AU",
-    "date": "2026-09-01",
-    "indicator": "AiG Industry Index",
-    "previous": "-29.9",
-    "unit": "",
-    "worse": false
-  },
   "AU|AiG Industry Index|2026-10-06": {
     "actual": "-24.2",
     "better": false,
@@ -32,17 +21,6 @@
     "unit": "",
     "worse": false
   },
-  "AU|Building Permits|2026-09-01": {
-    "actual": "-3.6",
-    "better": true,
-    "consensus": "-4.8",
-    "country": "AU",
-    "date": "2026-09-01",
-    "indicator": "Building Permits",
-    "previous": "7.2",
-    "unit": "%",
-    "worse": false
-  },
   "AU|Building Permits|2026-09-30": {
     "actual": "-6.1",
     "better": false,
@@ -62,6 +40,17 @@
     "date": "2026-11-02",
     "indicator": "Building Permits",
     "previous": "-6.1",
+    "unit": "%",
+    "worse": false
+  },
+  "AU|Building Permits|2026-12-01": {
+    "actual": "-1.1",
+    "better": true,
+    "consensus": "-3.6",
+    "country": "AU",
+    "date": "2026-12-01",
+    "indicator": "Building Permits",
+    "previous": "5.1",
     "unit": "%",
     "worse": false
   },
@@ -780,17 +769,6 @@
     "unit": "",
     "worse": false
   },
-  "CA|Manufacturing PMI|2026-09-01": {
-    "actual": "53",
-    "better": false,
-    "consensus": "",
-    "country": "CA",
-    "date": "2026-09-01",
-    "indicator": "Manufacturing PMI",
-    "previous": "53.5",
-    "unit": "",
-    "worse": false
-  },
   "CA|Manufacturing PMI|2026-10-01": {
     "actual": "51.5",
     "better": false,
@@ -1011,17 +989,6 @@
     "unit": "%",
     "worse": false
   },
-  "CH|Retail Sales|2026-09-01": {
-    "actual": "2.3",
-    "better": true,
-    "consensus": "1.3",
-    "country": "CH",
-    "date": "2026-09-01",
-    "indicator": "Retail Sales",
-    "previous": "1.5",
-    "unit": "%",
-    "worse": false
-  },
   "CH|Retail Sales|2026-10-01": {
     "actual": "3.2",
     "better": true,
@@ -1043,6 +1010,17 @@
     "previous": "3.2",
     "unit": "%",
     "worse": true
+  },
+  "CH|Retail Sales|2026-12-01": {
+    "actual": "3.8",
+    "better": true,
+    "consensus": "0.5",
+    "country": "CH",
+    "date": "2026-12-01",
+    "indicator": "Retail Sales",
+    "previous": "1.6",
+    "unit": "%",
+    "worse": false
   },
   "CH|ZEW Sentiment|2026-09-30": {
     "actual": "2.6",
@@ -1220,17 +1198,6 @@
     "unit": "%",
     "worse": true
   },
-  "CN|Manufacturing PMI|2026-09-01": {
-    "actual": "51.5",
-    "better": true,
-    "consensus": "50.9",
-    "country": "CN",
-    "date": "2026-09-01",
-    "indicator": "Manufacturing PMI",
-    "previous": "50.9",
-    "unit": "",
-    "worse": false
-  },
   "CN|Manufacturing PMI|2026-09-30": {
     "actual": "50.1",
     "better": true,
@@ -1274,6 +1241,17 @@
     "previous": "49.3",
     "unit": "",
     "worse": true
+  },
+  "CN|Manufacturing PMI|2026-12-01": {
+    "actual": "51.6",
+    "better": true,
+    "consensus": "51.5",
+    "country": "CN",
+    "date": "2026-12-01",
+    "indicator": "Manufacturing PMI",
+    "previous": "52.0",
+    "unit": "",
+    "worse": false
   },
   "CN|PPI|2026-09-09": {
     "actual": "3.8",
@@ -1825,17 +1803,6 @@
     "unit": "%",
     "worse": true
   },
-  "DE|Manufacturing PMI|2026-09-01": {
-    "actual": "54.3",
-    "better": true,
-    "consensus": "54.1",
-    "country": "DE",
-    "date": "2026-09-01",
-    "indicator": "Manufacturing PMI",
-    "previous": "54.1",
-    "unit": "",
-    "worse": false
-  },
   "DE|Manufacturing PMI|2026-09-23": {
     "actual": "53.8",
     "better": false,
@@ -1891,6 +1858,17 @@
     "unit": "",
     "worse": false
   },
+  "DE|Manufacturing PMI|2026-12-01": {
+    "actual": "55.1",
+    "better": true,
+    "consensus": "55.0",
+    "country": "DE",
+    "date": "2026-12-01",
+    "indicator": "Manufacturing PMI",
+    "previous": "55.0",
+    "unit": "",
+    "worse": false
+  },
   "DE|PPI|2026-09-18": {
     "actual": "1.1",
     "better": true,
@@ -1923,17 +1901,6 @@
     "previous": "1.9",
     "unit": "%",
     "worse": false
-  },
-  "DE|Retail Sales|2026-09-01": {
-    "actual": "-3.4",
-    "better": false,
-    "consensus": "0.4",
-    "country": "DE",
-    "date": "2026-09-01",
-    "indicator": "Retail Sales",
-    "previous": "-1.1",
-    "unit": "%",
-    "worse": true
   },
   "DE|Retail Sales|2026-09-30": {
     "actual": "1.3",
@@ -2496,17 +2463,6 @@
     "unit": "%",
     "worse": true
   },
-  "EMU|Inflation|2026-09-01": {
-    "actual": "0.2",
-    "better": false,
-    "consensus": "",
-    "country": "EMU",
-    "date": "2026-09-01",
-    "indicator": "Inflation",
-    "previous": "0",
-    "unit": "%",
-    "worse": true
-  },
   "EMU|Inflation|2026-09-17": {
     "actual": "0.2",
     "better": false,
@@ -2561,6 +2517,17 @@
     "previous": "0.3",
     "unit": "%",
     "worse": false
+  },
+  "EMU|Inflation|2026-12-01": {
+    "actual": "-0.7",
+    "better": false,
+    "consensus": "",
+    "country": "EMU",
+    "date": "2026-12-01",
+    "indicator": "Inflation",
+    "previous": "0.3",
+    "unit": "%",
+    "worse": true
   },
   "EMU|Manufacturing PMI|2026-09-23": {
     "actual": "52.7",
@@ -2727,17 +2694,6 @@
     "unit": "",
     "worse": true
   },
-  "EMU|Unemployment Rate|2026-09-01": {
-    "actual": "6.4",
-    "better": false,
-    "consensus": "6.3",
-    "country": "EMU",
-    "date": "2026-09-01",
-    "indicator": "Unemployment Rate",
-    "previous": "6.3",
-    "unit": "%",
-    "worse": true
-  },
   "EMU|Unemployment Rate|2026-10-01": {
     "actual": "6.4",
     "better": false,
@@ -2881,17 +2837,6 @@
     "unit": "%",
     "worse": true
   },
-  "ES|Manufacturing PMI|2026-09-01": {
-    "actual": "49.5",
-    "better": false,
-    "consensus": "50.1",
-    "country": "ES",
-    "date": "2026-09-01",
-    "indicator": "Manufacturing PMI",
-    "previous": "50.2",
-    "unit": "",
-    "worse": true
-  },
   "ES|Manufacturing PMI|2026-10-01": {
     "actual": "51",
     "better": true,
@@ -2913,6 +2858,17 @@
     "previous": "51.0",
     "unit": "",
     "worse": false
+  },
+  "ES|Manufacturing PMI|2026-12-01": {
+    "actual": "52.3",
+    "better": false,
+    "consensus": "52.5",
+    "country": "ES",
+    "date": "2026-12-01",
+    "indicator": "Manufacturing PMI",
+    "previous": "52.2",
+    "unit": "",
+    "worse": true
   },
   "ES|Services PMI|2026-09-03": {
     "actual": "57.8",
@@ -3222,17 +3178,6 @@
     "unit": "",
     "worse": false
   },
-  "IN|Manufacturing PMI|2026-09-01": {
-    "actual": "52.8",
-    "better": false,
-    "consensus": "52.9",
-    "country": "IN",
-    "date": "2026-09-01",
-    "indicator": "Manufacturing PMI",
-    "previous": "52.9",
-    "unit": "",
-    "worse": true
-  },
   "IN|Manufacturing PMI|2026-09-23": {
     "actual": "55.7",
     "better": false,
@@ -3274,6 +3219,17 @@
     "date": "2026-11-23",
     "indicator": "Manufacturing PMI",
     "previous": "54.7",
+    "unit": "",
+    "worse": false
+  },
+  "IN|Manufacturing PMI|2026-12-01": {
+    "actual": "55.7",
+    "better": true,
+    "consensus": "55.3",
+    "country": "IN",
+    "date": "2026-12-01",
+    "indicator": "Manufacturing PMI",
+    "previous": "56.0",
     "unit": "",
     "worse": false
   },
@@ -3343,17 +3299,6 @@
     "unit": "",
     "worse": false
   },
-  "IT|CPI|2026-09-01": {
-    "actual": "3.2",
-    "better": false,
-    "consensus": "3.2",
-    "country": "IT",
-    "date": "2026-09-01",
-    "indicator": "CPI",
-    "previous": "2.9",
-    "unit": "%",
-    "worse": false
-  },
   "IT|CPI|2026-09-16": {
     "actual": "3.2",
     "better": false,
@@ -3420,17 +3365,6 @@
     "unit": "%",
     "worse": true
   },
-  "IT|GDP|2026-09-01": {
-    "actual": "0.2",
-    "better": false,
-    "consensus": "0.2",
-    "country": "IT",
-    "date": "2026-09-01",
-    "indicator": "GDP",
-    "previous": "0.2",
-    "unit": "%",
-    "worse": false
-  },
   "IT|GDP|2026-10-30": {
     "actual": "0.0",
     "better": false,
@@ -3442,16 +3376,16 @@
     "unit": "%",
     "worse": true
   },
-  "IT|Manufacturing PMI|2026-09-01": {
-    "actual": "49.6",
-    "better": false,
-    "consensus": "51.5",
+  "IT|GDP|2026-12-01": {
+    "actual": "0.1",
+    "better": true,
+    "consensus": "0.0",
     "country": "IT",
-    "date": "2026-09-01",
-    "indicator": "Manufacturing PMI",
-    "previous": "51.3",
-    "unit": "",
-    "worse": true
+    "date": "2026-12-01",
+    "indicator": "GDP",
+    "previous": "0.0",
+    "unit": "%",
+    "worse": false
   },
   "IT|Manufacturing PMI|2026-10-01": {
     "actual": "50.4",
@@ -3474,6 +3408,17 @@
     "previous": "50.4",
     "unit": "",
     "worse": true
+  },
+  "IT|Manufacturing PMI|2026-12-01": {
+    "actual": "50.6",
+    "better": true,
+    "consensus": "49.6",
+    "country": "IT",
+    "date": "2026-12-01",
+    "indicator": "Manufacturing PMI",
+    "previous": "49.4",
+    "unit": "",
+    "worse": false
   },
   "JP|CPI|2026-09-17": {
     "actual": "1.9",
@@ -3882,6 +3827,17 @@
     "unit": "%",
     "worse": false
   },
+  "JP|Unemployment Rate|2026-11-30": {
+    "actual": "2.4",
+    "better": false,
+    "consensus": "2.4",
+    "country": "JP",
+    "date": "2026-11-30",
+    "indicator": "Unemployment Rate",
+    "previous": "2.4",
+    "unit": "%",
+    "worse": false
+  },
   "KR|GDP|2026-09-07": {
     "actual": "0.6",
     "better": false,
@@ -4034,17 +3990,6 @@
     "indicator": "ANZ \u2013 Roy Morgan Consumer Confidence",
     "previous": "96.2",
     "unit": "",
-    "worse": false
-  },
-  "NZ|Building Permits s.a.|2026-09-01": {
-    "actual": "-4.3",
-    "better": false,
-    "consensus": "",
-    "country": "NZ",
-    "date": "2026-09-01",
-    "indicator": "Building Permits s.a.",
-    "previous": "-3.6",
-    "unit": "%",
     "worse": false
   },
   "NZ|Building Permits s.a.|2026-09-30": {
@@ -5884,17 +5829,6 @@
     "unit": "",
     "worse": false
   },
-  "US|ISM Manufacturing Employment Index|2026-09-01": {
-    "actual": "51.2",
-    "better": false,
-    "consensus": "",
-    "country": "US",
-    "date": "2026-09-01",
-    "indicator": "ISM Manufacturing Employment Index",
-    "previous": "52.8",
-    "unit": "",
-    "worse": false
-  },
   "US|ISM Manufacturing Employment Index|2026-10-01": {
     "actual": "52.7",
     "better": false,
@@ -5914,17 +5848,6 @@
     "date": "2026-11-02",
     "indicator": "ISM Manufacturing Employment Index",
     "previous": "52.7",
-    "unit": "",
-    "worse": false
-  },
-  "US|ISM Manufacturing New Orders Index|2026-09-01": {
-    "actual": "53.7",
-    "better": false,
-    "consensus": "",
-    "country": "US",
-    "date": "2026-09-01",
-    "indicator": "ISM Manufacturing New Orders Index",
-    "previous": "56.7",
     "unit": "",
     "worse": false
   },
@@ -5949,17 +5872,6 @@
     "previous": "55.3",
     "unit": "",
     "worse": false
-  },
-  "US|ISM Manufacturing Prices Paid|2026-09-01": {
-    "actual": "71.1",
-    "better": false,
-    "consensus": "72",
-    "country": "US",
-    "date": "2026-09-01",
-    "indicator": "ISM Manufacturing Prices Paid",
-    "previous": "71.1",
-    "unit": "",
-    "worse": true
   },
   "US|ISM Manufacturing Prices Paid|2026-10-01": {
     "actual": "77.9",
@@ -6313,17 +6225,6 @@
     "unit": "%",
     "worse": false
   },
-  "US|JOLTS Job Openings|2026-09-01": {
-    "actual": "7.271",
-    "better": false,
-    "consensus": "7.3",
-    "country": "US",
-    "date": "2026-09-01",
-    "indicator": "JOLTS Job Openings",
-    "previous": "7.359",
-    "unit": "",
-    "worse": true
-  },
   "US|JOLTS Job Openings|2026-09-29": {
     "actual": "7.079",
     "better": false,
@@ -6345,17 +6246,6 @@
     "previous": "7.079",
     "unit": "",
     "worse": false
-  },
-  "US|Manufacturing PMI|2026-09-01": {
-    "actual": "54.6",
-    "better": false,
-    "consensus": "55.2",
-    "country": "US",
-    "date": "2026-09-01",
-    "indicator": "Manufacturing PMI",
-    "previous": "55.6",
-    "unit": "",
-    "worse": true
   },
   "US|Manufacturing PMI|2026-09-23": {
     "actual": "57",
