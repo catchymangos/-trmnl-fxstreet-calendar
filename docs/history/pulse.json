@@ -2007,14 +2007,14 @@
     "week": "2026-W48"
   },
   "2026-W49": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "rows": {
       "AU": {
-        "driver": "Consumer Price Index (YoY)",
-        "driver_dir": 1,
-        "n": 3,
-        "tone": 1.0,
-        "weight": 6.1
+        "driver": "Gross Domestic Product (QoQ)",
+        "driver_dir": -1,
+        "n": 4,
+        "tone": -0.648,
+        "weight": 9.1
       },
       "CA": {
         "driver": "Gross Domestic Product Annualized",
@@ -2040,16 +2040,16 @@
       "DE": {
         "driver": "Consumer Price Index (MoM)",
         "driver_dir": -1,
-        "n": 9,
-        "tone": -0.858,
-        "weight": 25.4
+        "n": 7,
+        "tone": -0.814,
+        "weight": 19.4
       },
       "EMU": {
         "driver": "Core Harmonized Index of Consumer Prices (YoY)",
         "driver_dir": -1,
-        "n": 4,
+        "n": 5,
         "tone": -1.0,
-        "weight": 14.3
+        "weight": 17.3
       },
       "ES": {
         "driver": "Harmonized Index of Consumer Prices (YoY)",
@@ -2087,17 +2087,17 @@
         "weight": 7.5
       },
       "US": {
-        "driver": "Core Personal Consumption Expenditures - Price Index (YoY)",
+        "driver": "ISM Manufacturing PMI",
         "driver_dir": 1,
-        "n": 8,
-        "tone": 0.366,
-        "weight": 14.5
+        "n": 4,
+        "tone": 0.41,
+        "weight": 6.1
       }
     },
     "trends": {
       "AU": {
-        "dir": 1,
-        "streak": 2
+        "dir": -1,
+        "streak": 1
       },
       "CA": {
         "dir": 0,
