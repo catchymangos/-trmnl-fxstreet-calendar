@@ -2019,9 +2019,9 @@
       "CA": {
         "driver": "Gross Domestic Product Annualized",
         "driver_dir": 1,
-        "n": 2,
-        "tone": 0.2,
-        "weight": 7.5
+        "n": 5,
+        "tone": 0.475,
+        "weight": 18.3
       },
       "CH": {
         "driver": "Real Retail Sales (YoY)",
@@ -2047,9 +2047,9 @@
       "EMU": {
         "driver": "Core Harmonized Index of Consumer Prices (YoY)",
         "driver_dir": -1,
-        "n": 7,
-        "tone": -0.507,
-        "weight": 21.9
+        "n": 8,
+        "tone": -0.561,
+        "weight": 24.6
       },
       "ES": {
         "driver": "HCOB Manufacturing PMI",
@@ -2082,9 +2082,9 @@
       "US": {
         "driver": "ADP Employment Change",
         "driver_dir": -1,
-        "n": 9,
-        "tone": 0.03,
-        "weight": 16.7
+        "n": 13,
+        "tone": -0.089,
+        "weight": 28.1
       }
     },
     "trends": {
