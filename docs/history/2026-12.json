@@ -263,6 +263,17 @@
     "unit": "",
     "worse": false
   },
+  "IN|Rate Decision|2026-12-04": {
+    "actual": "6.0",
+    "better": true,
+    "consensus": "5.75",
+    "country": "IN",
+    "date": "2026-12-04",
+    "indicator": "Rate Decision",
+    "previous": "5.5",
+    "unit": "%",
+    "worse": false
+  },
   "IN|Services PMI|2026-12-03": {
     "actual": "56.6",
     "better": true,
