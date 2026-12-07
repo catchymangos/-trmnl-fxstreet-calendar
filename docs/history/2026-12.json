@@ -197,6 +197,28 @@
     "unit": "",
     "worse": false
   },
+  "DE|Factory Orders n.s.a.|2026-12-07": {
+    "actual": "-0.8",
+    "better": false,
+    "consensus": "",
+    "country": "DE",
+    "date": "2026-12-07",
+    "indicator": "Factory Orders n.s.a.",
+    "previous": "3.3",
+    "unit": "%",
+    "worse": false
+  },
+  "DE|Factory Orders s.a.|2026-12-07": {
+    "actual": "-3.1",
+    "better": false,
+    "consensus": "1.0",
+    "country": "DE",
+    "date": "2026-12-07",
+    "indicator": "Factory Orders s.a.",
+    "previous": "4.4",
+    "unit": "%",
+    "worse": true
+  },
   "DE|HCOB Composite PMI|2026-12-03": {
     "actual": "55.9",
     "better": true,
@@ -228,6 +250,28 @@
     "indicator": "Services PMI",
     "previous": "54.0",
     "unit": "",
+    "worse": false
+  },
+  "EMU|Employment Change|2026-12-07": {
+    "actual": "0.0",
+    "better": false,
+    "consensus": "0.0",
+    "country": "EMU",
+    "date": "2026-12-07",
+    "indicator": "Employment Change",
+    "previous": "0.0",
+    "unit": "%",
+    "worse": false
+  },
+  "EMU|GDP|2026-12-07": {
+    "actual": "0.4",
+    "better": false,
+    "consensus": "0.4",
+    "country": "EMU",
+    "date": "2026-12-07",
+    "indicator": "GDP",
+    "previous": "0.4",
+    "unit": "%",
     "worse": false
   },
   "EMU|HCOB Composite PMI|2026-12-03": {
@@ -273,6 +317,17 @@
     "previous": "-0.7",
     "unit": "%",
     "worse": true
+  },
+  "EMU|Sentix Investor Confidence|2026-12-07": {
+    "actual": "0.7",
+    "better": false,
+    "consensus": "",
+    "country": "EMU",
+    "date": "2026-12-07",
+    "indicator": "Sentix Investor Confidence",
+    "previous": "2.4",
+    "unit": "",
+    "worse": false
   },
   "EMU|Unemployment Rate|2026-12-02": {
     "actual": "6.6",

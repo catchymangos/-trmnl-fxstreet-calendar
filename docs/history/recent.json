@@ -1506,6 +1506,17 @@
     "unit": "%",
     "worse": false
   },
+  "DE|Factory Orders n.s.a.|2026-12-07": {
+    "actual": "-0.8",
+    "better": false,
+    "consensus": "",
+    "country": "DE",
+    "date": "2026-12-07",
+    "indicator": "Factory Orders n.s.a.",
+    "previous": "3.3",
+    "unit": "%",
+    "worse": false
+  },
   "DE|Factory Orders s.a.|2026-10-06": {
     "actual": "-10.6",
     "better": false,
@@ -1525,6 +1536,17 @@
     "date": "2026-11-05",
     "indicator": "Factory Orders s.a.",
     "previous": "-10.6",
+    "unit": "%",
+    "worse": true
+  },
+  "DE|Factory Orders s.a.|2026-12-07": {
+    "actual": "-3.1",
+    "better": false,
+    "consensus": "1.0",
+    "country": "DE",
+    "date": "2026-12-07",
+    "indicator": "Factory Orders s.a.",
+    "previous": "4.4",
     "unit": "%",
     "worse": true
   },
@@ -1681,17 +1703,6 @@
     "previous": "90.2",
     "unit": "",
     "worse": false
-  },
-  "DE|Industrial Production|2026-09-07": {
-    "actual": "-1.6",
-    "better": false,
-    "consensus": "",
-    "country": "DE",
-    "date": "2026-09-07",
-    "indicator": "Industrial Production",
-    "previous": "-0.1",
-    "unit": "%",
-    "worse": true
   },
   "DE|Industrial Production|2026-10-07": {
     "actual": "2.3",
@@ -2287,17 +2298,6 @@
     "unit": "",
     "worse": true
   },
-  "EMU|Employment Change|2026-09-07": {
-    "actual": "0.1",
-    "better": false,
-    "consensus": "0.1",
-    "country": "EMU",
-    "date": "2026-09-07",
-    "indicator": "Employment Change",
-    "previous": "0.1",
-    "unit": "%",
-    "worse": false
-  },
   "EMU|Employment Change|2026-11-13": {
     "actual": "0.0",
     "better": false,
@@ -2309,14 +2309,14 @@
     "unit": "%",
     "worse": true
   },
-  "EMU|GDP|2026-09-07": {
-    "actual": "0.6",
-    "better": true,
-    "consensus": "0.4",
+  "EMU|Employment Change|2026-12-07": {
+    "actual": "0.0",
+    "better": false,
+    "consensus": "0.0",
     "country": "EMU",
-    "date": "2026-09-07",
-    "indicator": "GDP",
-    "previous": "0.4",
+    "date": "2026-12-07",
+    "indicator": "Employment Change",
+    "previous": "0.0",
     "unit": "%",
     "worse": false
   },
@@ -2337,6 +2337,17 @@
     "consensus": "0.4",
     "country": "EMU",
     "date": "2026-11-13",
+    "indicator": "GDP",
+    "previous": "0.4",
+    "unit": "%",
+    "worse": false
+  },
+  "EMU|GDP|2026-12-07": {
+    "actual": "0.4",
+    "better": false,
+    "consensus": "0.4",
+    "country": "EMU",
+    "date": "2026-12-07",
     "indicator": "GDP",
     "previous": "0.4",
     "unit": "%",
@@ -2606,17 +2617,6 @@
     "unit": "%",
     "worse": true
   },
-  "EMU|Sentix Investor Confidence|2026-09-07": {
-    "actual": "5.1",
-    "better": false,
-    "consensus": "",
-    "country": "EMU",
-    "date": "2026-09-07",
-    "indicator": "Sentix Investor Confidence",
-    "previous": "0.9",
-    "unit": "",
-    "worse": false
-  },
   "EMU|Sentix Investor Confidence|2026-10-05": {
     "actual": "2.7",
     "better": false,
@@ -2636,6 +2636,17 @@
     "date": "2026-11-09",
     "indicator": "Sentix Investor Confidence",
     "previous": "2.7",
+    "unit": "",
+    "worse": false
+  },
+  "EMU|Sentix Investor Confidence|2026-12-07": {
+    "actual": "0.7",
+    "better": false,
+    "consensus": "",
+    "country": "EMU",
+    "date": "2026-12-07",
+    "indicator": "Sentix Investor Confidence",
+    "previous": "2.4",
     "unit": "",
     "worse": false
   },
@@ -3486,17 +3497,6 @@
     "unit": "%",
     "worse": true
   },
-  "JP|Current Account n.s.a.|2026-09-07": {
-    "actual": "2988",
-    "better": true,
-    "consensus": "2870",
-    "country": "JP",
-    "date": "2026-09-07",
-    "indicator": "Current Account n.s.a.",
-    "previous": "-92.3",
-    "unit": "\u00a5",
-    "worse": false
-  },
   "JP|Current Account n.s.a.|2026-10-07": {
     "actual": "4062",
     "better": true,
@@ -3552,17 +3552,6 @@
     "unit": "%",
     "worse": false
   },
-  "JP|GDP|2026-09-07": {
-    "actual": "0.4",
-    "better": true,
-    "consensus": "0.4",
-    "country": "JP",
-    "date": "2026-09-07",
-    "indicator": "GDP",
-    "previous": "0.3",
-    "unit": "%",
-    "worse": false
-  },
   "JP|GDP|2026-11-15": {
     "actual": "0.0",
     "better": false,
@@ -3606,17 +3595,6 @@
     "previous": "18.9",
     "unit": "%",
     "worse": true
-  },
-  "JP|Labor Cash Earnings|2026-09-07": {
-    "actual": "4.7",
-    "better": true,
-    "consensus": "3.9",
-    "country": "JP",
-    "date": "2026-09-07",
-    "indicator": "Labor Cash Earnings",
-    "previous": "3.4",
-    "unit": "%",
-    "worse": false
   },
   "JP|Labor Cash Earnings|2026-10-06": {
     "actual": "3.8",
@@ -3835,17 +3813,6 @@
     "date": "2026-11-30",
     "indicator": "Unemployment Rate",
     "previous": "2.4",
-    "unit": "%",
-    "worse": false
-  },
-  "KR|GDP|2026-09-07": {
-    "actual": "0.6",
-    "better": false,
-    "consensus": "0.6",
-    "country": "KR",
-    "date": "2026-09-07",
-    "indicator": "GDP",
-    "previous": "0.6",
     "unit": "%",
     "worse": false
   },
@@ -4948,17 +4915,6 @@
     "previous": "3.75",
     "unit": "%",
     "worse": false
-  },
-  "UK|Retail Sales|2026-09-07": {
-    "actual": "0.5",
-    "better": false,
-    "consensus": "1.2",
-    "country": "UK",
-    "date": "2026-09-07",
-    "indicator": "Retail Sales",
-    "previous": "1",
-    "unit": "%",
-    "worse": true
   },
   "UK|Retail Sales|2026-09-18": {
     "actual": "0.5",
