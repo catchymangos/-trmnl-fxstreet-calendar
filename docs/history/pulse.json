@@ -2136,14 +2136,14 @@
     "week": "2026-W49"
   },
   "2026-W50": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "rows": {
       "AU": {
         "driver": "Gross Domestic Product (QoQ)",
         "driver_dir": -1,
-        "n": 6,
-        "tone": -0.027,
-        "weight": 14.6
+        "n": 5,
+        "tone": -0.087,
+        "weight": 13.8
       },
       "CA": {
         "driver": "Net Change in Employment",
@@ -2152,54 +2152,47 @@
         "tone": 0.667,
         "weight": 10.8
       },
-      "CH": {
-        "driver": "Real Retail Sales (YoY)",
-        "driver_dir": 1,
-        "n": 1,
-        "tone": 1.0,
-        "weight": 1.8
-      },
       "CN": {
-        "driver": "RatingDog Manufacturing PMI",
+        "driver": "RatingDog Services PMI",
         "driver_dir": 1,
-        "n": 2,
-        "tone": 1.0,
-        "weight": 5.4
+        "n": 5,
+        "tone": 0.342,
+        "weight": 7.9
       },
       "DE": {
-        "driver": "HCOB Manufacturing PMI",
+        "driver": "HCOB Composite PMI",
         "driver_dir": 1,
         "n": 4,
-        "tone": 0.742,
+        "tone": 0.161,
         "weight": 6.2
       },
       "EMU": {
-        "driver": "Core Harmonized Index of Consumer Prices (YoY)",
+        "driver": "Unemployment Rate",
         "driver_dir": -1,
-        "n": 8,
-        "tone": -0.561,
-        "weight": 24.6
+        "n": 5,
+        "tone": -0.027,
+        "weight": 11.1
       },
       "ES": {
-        "driver": "HCOB Manufacturing PMI",
+        "driver": "HCOB Services PMI",
         "driver_dir": -1,
-        "n": 2,
+        "n": 1,
         "tone": -1.0,
-        "weight": 3.6
+        "weight": 1.8
       },
       "IN": {
         "driver": "RBI Interest Rate Decision (Repo Rate)",
         "driver_dir": 1,
-        "n": 4,
-        "tone": 1.0,
-        "weight": 8.4
-      },
-      "IT": {
-        "driver": "Gross Domestic Product (QoQ)",
-        "driver_dir": 1,
         "n": 3,
         "tone": 1.0,
-        "weight": 7.8
+        "weight": 6.6
+      },
+      "JP": {
+        "driver": "Gross Domestic Product (QoQ)",
+        "driver_dir": -1,
+        "n": 5,
+        "tone": -0.504,
+        "weight": 12.1
       },
       "TR": {
         "driver": "Consumer Price Index (YoY)",
@@ -2208,12 +2201,19 @@
         "tone": -1.0,
         "weight": 3.0
       },
+      "UK": {
+        "driver": "BRC Like-For-Like Retail Sales (YoY)",
+        "driver_dir": -1,
+        "n": 1,
+        "tone": -1.0,
+        "weight": 1.8
+      },
       "US": {
         "driver": "ADP Employment Change",
         "driver_dir": -1,
-        "n": 12,
-        "tone": -0.121,
-        "weight": 27.3
+        "n": 9,
+        "tone": -0.227,
+        "weight": 22.0
       }
     },
     "trends": {
@@ -2222,10 +2222,6 @@
         "streak": 0
       },
       "CA": {
-        "dir": 1,
-        "streak": 2
-      },
-      "CH": {
         "dir": 1,
         "streak": 2
       },
@@ -2238,8 +2234,8 @@
         "streak": 1
       },
       "EMU": {
-        "dir": -1,
-        "streak": 2
+        "dir": 0,
+        "streak": 0
       },
       "ES": {
         "dir": -1,
@@ -2249,17 +2245,21 @@
         "dir": 1,
         "streak": 2
       },
-      "IT": {
-        "dir": 1,
-        "streak": 2
+      "JP": {
+        "dir": -1,
+        "streak": 1
       },
       "TR": {
         "dir": -1,
         "streak": 2
       },
+      "UK": {
+        "dir": -1,
+        "streak": 1
+      },
       "US": {
-        "dir": 0,
-        "streak": 0
+        "dir": -1,
+        "streak": 1
       }
     },
     "week": "2026-W50"
