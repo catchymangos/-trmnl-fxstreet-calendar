@@ -2211,9 +2211,9 @@
       "US": {
         "driver": "ADP Employment Change",
         "driver_dir": -1,
-        "n": 9,
-        "tone": -0.227,
-        "weight": 22.0
+        "n": 11,
+        "tone": -0.212,
+        "weight": 23.6
       }
     },
     "trends": {
