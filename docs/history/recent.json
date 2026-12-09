@@ -1055,17 +1055,6 @@
     "unit": "",
     "worse": false
   },
-  "CN|CPI|2026-09-09": {
-    "actual": "0.4",
-    "better": true,
-    "consensus": "0.3",
-    "country": "CN",
-    "date": "2026-09-09",
-    "indicator": "CPI",
-    "previous": "-0.1",
-    "unit": "%",
-    "worse": false
-  },
   "CN|CPI|2026-10-14": {
     "actual": "0.2",
     "better": false,
@@ -1087,6 +1076,17 @@
     "previous": "0.2",
     "unit": "%",
     "worse": true
+  },
+  "CN|CPI|2026-12-09": {
+    "actual": "-0.2",
+    "better": false,
+    "consensus": "-0.2",
+    "country": "CN",
+    "date": "2026-12-09",
+    "indicator": "CPI",
+    "previous": "0.0",
+    "unit": "%",
+    "worse": false
   },
   "CN|Exports|2026-10-14": {
     "actual": "36.3",
@@ -1253,17 +1253,6 @@
     "unit": "",
     "worse": false
   },
-  "CN|PPI|2026-09-09": {
-    "actual": "3.8",
-    "better": true,
-    "consensus": "3.7",
-    "country": "CN",
-    "date": "2026-09-09",
-    "indicator": "PPI",
-    "previous": "3.5",
-    "unit": "%",
-    "worse": false
-  },
   "CN|PPI|2026-10-14": {
     "actual": "5.0",
     "better": true,
@@ -1283,6 +1272,17 @@
     "date": "2026-11-09",
     "indicator": "PPI",
     "previous": "5.0",
+    "unit": "%",
+    "worse": false
+  },
+  "CN|PPI|2026-12-09": {
+    "actual": "5.3",
+    "better": true,
+    "consensus": "5.2",
+    "country": "CN",
+    "date": "2026-12-09",
+    "indicator": "PPI",
+    "previous": "5.7",
     "unit": "%",
     "worse": false
   },
@@ -3871,6 +3871,17 @@
     "unit": "%",
     "worse": false
   },
+  "KR|GDP|2026-12-08": {
+    "actual": "1.1",
+    "better": true,
+    "consensus": "1.0",
+    "country": "KR",
+    "date": "2026-12-08",
+    "indicator": "GDP",
+    "previous": "1.0",
+    "unit": "%",
+    "worse": false
+  },
   "KR|Rate Decision|2026-10-22": {
     "actual": "3.0",
     "better": false,
@@ -3892,17 +3903,6 @@
     "previous": "3.0",
     "unit": "%",
     "worse": false
-  },
-  "MX|Headline Inflation|2026-09-09": {
-    "actual": "0.2",
-    "better": false,
-    "consensus": "0.25",
-    "country": "MX",
-    "date": "2026-09-09",
-    "indicator": "Headline Inflation",
-    "previous": "0.03",
-    "unit": "%",
-    "worse": true
   },
   "MX|Headline Inflation|2026-10-08": {
     "actual": "0.42",
@@ -4255,6 +4255,17 @@
     "previous": "2.75",
     "unit": "%",
     "worse": true
+  },
+  "NZ|Rate Decision|2026-12-09": {
+    "actual": "3.0",
+    "better": false,
+    "consensus": "3.0",
+    "country": "NZ",
+    "date": "2026-12-09",
+    "indicator": "Rate Decision",
+    "previous": "2.75",
+    "unit": "%",
+    "worse": false
   },
   "NZ|Retail Sales|2026-11-22": {
     "actual": "2.2",
@@ -5157,17 +5168,6 @@
     "previous": "3.7",
     "unit": "%",
     "worse": true
-  },
-  "US|ADP Jobs|2026-09-09": {
-    "actual": "12",
-    "better": false,
-    "consensus": "",
-    "country": "US",
-    "date": "2026-09-09",
-    "indicator": "ADP Jobs",
-    "previous": "11.75",
-    "unit": "",
-    "worse": false
   },
   "US|ADP Jobs|2026-09-15": {
     "actual": "16.25",

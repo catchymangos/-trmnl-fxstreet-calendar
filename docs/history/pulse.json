@@ -2136,14 +2136,14 @@
     "week": "2026-W49"
   },
   "2026-W50": {
-    "date": "2026-12-08",
+    "date": "2026-12-09",
     "rows": {
       "AU": {
-        "driver": "Gross Domestic Product (QoQ)",
-        "driver_dir": -1,
-        "n": 5,
-        "tone": -0.087,
-        "weight": 13.8
+        "driver": "Trade Balance (MoM)",
+        "driver_dir": 1,
+        "n": 1,
+        "tone": 1.0,
+        "weight": 2.7
       },
       "CA": {
         "driver": "Net Change in Employment",
@@ -2155,9 +2155,9 @@
       "CN": {
         "driver": "RatingDog Services PMI",
         "driver_dir": 1,
-        "n": 5,
-        "tone": 0.342,
-        "weight": 7.9
+        "n": 6,
+        "tone": 0.464,
+        "weight": 9.7
       },
       "DE": {
         "driver": "HCOB Composite PMI",
@@ -2167,11 +2167,11 @@
         "weight": 6.2
       },
       "EMU": {
-        "driver": "Unemployment Rate",
+        "driver": "Retail Sales (YoY)",
         "driver_dir": -1,
-        "n": 5,
-        "tone": -0.027,
-        "weight": 11.1
+        "n": 4,
+        "tone": 0.333,
+        "weight": 8.1
       },
       "ES": {
         "driver": "HCOB Services PMI",
@@ -2194,6 +2194,13 @@
         "tone": -0.504,
         "weight": 12.1
       },
+      "KR": {
+        "driver": "Gross Domestic Product Growth (QoQ)",
+        "driver_dir": 1,
+        "n": 1,
+        "tone": 1.0,
+        "weight": 3.0
+      },
       "TR": {
         "driver": "Consumer Price Index (YoY)",
         "driver_dir": -1,
@@ -2209,17 +2216,17 @@
         "weight": 1.8
       },
       "US": {
-        "driver": "ADP Employment Change",
+        "driver": "Nonfarm Payrolls",
         "driver_dir": -1,
-        "n": 11,
-        "tone": -0.212,
-        "weight": 23.6
+        "n": 10,
+        "tone": -0.026,
+        "weight": 19.1
       }
     },
     "trends": {
       "AU": {
-        "dir": 0,
-        "streak": 0
+        "dir": 1,
+        "streak": 1
       },
       "CA": {
         "dir": 1,
@@ -2234,8 +2241,8 @@
         "streak": 1
       },
       "EMU": {
-        "dir": 0,
-        "streak": 0
+        "dir": 1,
+        "streak": 1
       },
       "ES": {
         "dir": -1,
@@ -2249,6 +2256,10 @@
         "dir": -1,
         "streak": 1
       },
+      "KR": {
+        "dir": 1,
+        "streak": 1
+      },
       "TR": {
         "dir": -1,
         "streak": 2
@@ -2258,8 +2269,8 @@
         "streak": 1
       },
       "US": {
-        "dir": -1,
-        "streak": 1
+        "dir": 0,
+        "streak": 0
       }
     },
     "week": "2026-W50"
