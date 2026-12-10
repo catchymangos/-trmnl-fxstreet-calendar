@@ -989,6 +989,17 @@
     "unit": "%",
     "worse": false
   },
+  "CH|Rate Decision|2026-12-10": {
+    "actual": "0.0",
+    "better": false,
+    "consensus": "0.0",
+    "country": "CH",
+    "date": "2026-12-10",
+    "indicator": "Rate Decision",
+    "previous": "0.0",
+    "unit": "%",
+    "worse": false
+  },
   "CH|Retail Sales|2026-10-01": {
     "actual": "3.2",
     "better": true,
@@ -1791,6 +1802,17 @@
     "previous": "-0.1",
     "unit": "%",
     "worse": true
+  },
+  "DE|Inflation|2026-12-10": {
+    "actual": "-0.6",
+    "better": false,
+    "consensus": "-0.6",
+    "country": "DE",
+    "date": "2026-12-10",
+    "indicator": "Inflation",
+    "previous": "-0.6",
+    "unit": "%",
+    "worse": false
   },
   "DE|Manufacturing PMI|2026-09-23": {
     "actual": "53.8",
@@ -4036,6 +4058,17 @@
     "unit": "",
     "worse": false
   },
+  "NZ|Business NZ PMI|2026-12-10": {
+    "actual": "54.1",
+    "better": false,
+    "consensus": "",
+    "country": "NZ",
+    "date": "2026-12-10",
+    "indicator": "Business NZ PMI",
+    "previous": "54.9",
+    "unit": "",
+    "worse": false
+  },
   "NZ|Business NZ PSI|2026-09-13": {
     "actual": "51.2",
     "better": false,
@@ -4385,6 +4418,17 @@
     "date": "2026-10-22",
     "indicator": "Rate Decision",
     "previous": "37.0",
+    "unit": "%",
+    "worse": false
+  },
+  "TR|Rate Decision|2026-12-10": {
+    "actual": "36.0",
+    "better": false,
+    "consensus": "36.0",
+    "country": "TR",
+    "date": "2026-12-10",
+    "indicator": "Rate Decision",
+    "previous": "36.0",
     "unit": "%",
     "worse": false
   },
@@ -5367,6 +5411,17 @@
     "unit": "%",
     "worse": false
   },
+  "US|CPI|2026-12-10": {
+    "actual": "-0.1",
+    "better": false,
+    "consensus": "-0.1",
+    "country": "US",
+    "date": "2026-12-10",
+    "indicator": "CPI",
+    "previous": "0.4",
+    "unit": "%",
+    "worse": false
+  },
   "US|Challenger Job Cuts|2026-10-01": {
     "actual": "43.281",
     "better": false,
@@ -6170,6 +6225,17 @@
     "unit": "",
     "worse": false
   },
+  "US|Initial Jobless Claims|2026-12-10": {
+    "actual": "193.0",
+    "better": false,
+    "consensus": "191.0",
+    "country": "US",
+    "date": "2026-12-10",
+    "indicator": "Initial Jobless Claims",
+    "previous": "181.0",
+    "unit": "",
+    "worse": true
+  },
   "US|Interest Rate Projections - 1st year|2026-09-16": {
     "actual": "4.1",
     "better": false,
@@ -6565,6 +6631,17 @@
     "previous": "-27.0",
     "unit": "$",
     "worse": true
+  },
+  "US|Monthly Budget Statement|2026-12-10": {
+    "actual": "-183.0",
+    "better": true,
+    "consensus": "-257.5",
+    "country": "US",
+    "date": "2026-12-10",
+    "indicator": "Monthly Budget Statement",
+    "previous": "-404.1",
+    "unit": "$",
+    "worse": false
   },
   "US|NY Empire State Manufacturing Index|2026-09-15": {
     "actual": "7.6",

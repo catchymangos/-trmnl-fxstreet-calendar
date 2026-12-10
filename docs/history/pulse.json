@@ -2204,9 +2204,9 @@
       "US": {
         "driver": "Nonfarm Payrolls",
         "driver_dir": -1,
-        "n": 6,
-        "tone": -0.231,
-        "weight": 13.0
+        "n": 8,
+        "tone": -0.205,
+        "weight": 14.6
       }
     },
     "trends": {
