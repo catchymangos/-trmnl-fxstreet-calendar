@@ -142,6 +142,17 @@
     "unit": "",
     "worse": false
   },
+  "CA|Rate Decision|2026-12-09": {
+    "actual": "2.75",
+    "better": false,
+    "consensus": "2.75",
+    "country": "CA",
+    "date": "2026-12-09",
+    "indicator": "Rate Decision",
+    "previous": "2.5",
+    "unit": "%",
+    "worse": false
+  },
   "CA|Unemployment Rate|2026-12-04": {
     "actual": "6.4",
     "better": true,
@@ -328,6 +339,17 @@
     "previous": "54.0",
     "unit": "",
     "worse": false
+  },
+  "DE|Trade Balance|2026-12-09": {
+    "actual": "11.9",
+    "better": false,
+    "consensus": "16.4",
+    "country": "DE",
+    "date": "2026-12-09",
+    "indicator": "Trade Balance",
+    "previous": "15.6",
+    "unit": "\u20ac",
+    "worse": true
   },
   "EMU|Employment Change|2026-12-07": {
     "actual": "0.0",
@@ -560,6 +582,17 @@
     "unit": "%",
     "worse": false
   },
+  "MX|Headline Inflation|2026-12-09": {
+    "actual": "0.78",
+    "better": false,
+    "consensus": "0.82",
+    "country": "MX",
+    "date": "2026-12-09",
+    "indicator": "Headline Inflation",
+    "previous": "0.65",
+    "unit": "%",
+    "worse": true
+  },
   "NZ|Building Permits s.a.|2026-12-01": {
     "actual": "-1.1",
     "better": false,
@@ -659,6 +692,17 @@
     "unit": "%",
     "worse": false
   },
+  "US|Existing Home Sales Change|2026-12-09": {
+    "actual": "-6.2",
+    "better": false,
+    "consensus": "",
+    "country": "US",
+    "date": "2026-12-09",
+    "indicator": "Existing Home Sales Change",
+    "previous": "-5.5",
+    "unit": "%",
+    "worse": false
+  },
   "US|Factory Orders|2026-12-03": {
     "actual": "1.0",
     "better": true,
@@ -747,6 +791,61 @@
     "unit": "",
     "worse": false
   },
+  "US|Interest Rate Projections - 1st year|2026-12-09": {
+    "actual": "4.6",
+    "better": false,
+    "consensus": "",
+    "country": "US",
+    "date": "2026-12-09",
+    "indicator": "Interest Rate Projections - 1st year",
+    "previous": "4.1",
+    "unit": "%",
+    "worse": false
+  },
+  "US|Interest Rate Projections - 2nd year|2026-12-09": {
+    "actual": "4.1",
+    "better": false,
+    "consensus": "",
+    "country": "US",
+    "date": "2026-12-09",
+    "indicator": "Interest Rate Projections - 2nd year",
+    "previous": "3.9",
+    "unit": "%",
+    "worse": false
+  },
+  "US|Interest Rate Projections - 3rd year|2026-12-09": {
+    "actual": "3.6",
+    "better": false,
+    "consensus": "",
+    "country": "US",
+    "date": "2026-12-09",
+    "indicator": "Interest Rate Projections - 3rd year",
+    "previous": "3.6",
+    "unit": "%",
+    "worse": false
+  },
+  "US|Interest Rate Projections - Current|2026-12-09": {
+    "actual": "4.1",
+    "better": false,
+    "consensus": "",
+    "country": "US",
+    "date": "2026-12-09",
+    "indicator": "Interest Rate Projections - Current",
+    "previous": "4.1",
+    "unit": "%",
+    "worse": false
+  },
+  "US|Interest Rate Projections - Longer|2026-12-09": {
+    "actual": "3.4",
+    "better": false,
+    "consensus": "",
+    "country": "US",
+    "date": "2026-12-09",
+    "indicator": "Interest Rate Projections - Longer",
+    "previous": "3.2",
+    "unit": "%",
+    "worse": false
+  },
   "US|JOLTS Job Openings|2026-12-01": {
     "actual": "7.739",
     "better": true,
@@ -810,6 +909,17 @@
     "date": "2026-12-08",
     "indicator": "Nonfarm Productivity",
     "previous": "3.6",
+    "unit": "%",
+    "worse": false
+  },
+  "US|Rate Decision|2026-12-09": {
+    "actual": "4.25",
+    "better": false,
+    "consensus": "4.25",
+    "country": "US",
+    "date": "2026-12-09",
+    "indicator": "Rate Decision",
+    "previous": "4.0",
     "unit": "%",
     "worse": false
   },

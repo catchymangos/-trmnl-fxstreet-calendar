@@ -2136,15 +2136,8 @@
     "week": "2026-W49"
   },
   "2026-W50": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "rows": {
-      "AU": {
-        "driver": "Trade Balance (MoM)",
-        "driver_dir": 1,
-        "n": 1,
-        "tone": 1.0,
-        "weight": 2.7
-      },
       "CA": {
         "driver": "Net Change in Employment",
         "driver_dir": 1,
@@ -2153,39 +2146,32 @@
         "weight": 10.8
       },
       "CN": {
-        "driver": "RatingDog Services PMI",
+        "driver": "Trade Balance CNY",
         "driver_dir": 1,
-        "n": 6,
-        "tone": 0.464,
-        "weight": 9.7
+        "n": 5,
+        "tone": 0.257,
+        "weight": 7.0
       },
       "DE": {
-        "driver": "HCOB Composite PMI",
-        "driver_dir": 1,
-        "n": 4,
-        "tone": 0.161,
-        "weight": 6.2
+        "driver": "Industrial Production s.a. (MoM)",
+        "driver_dir": -1,
+        "n": 3,
+        "tone": -1.0,
+        "weight": 4.4
       },
       "EMU": {
         "driver": "Retail Sales (YoY)",
         "driver_dir": -1,
-        "n": 4,
-        "tone": 0.333,
-        "weight": 8.1
-      },
-      "ES": {
-        "driver": "HCOB Services PMI",
-        "driver_dir": -1,
         "n": 1,
         "tone": -1.0,
-        "weight": 1.8
+        "weight": 2.7
       },
       "IN": {
         "driver": "RBI Interest Rate Decision (Repo Rate)",
         "driver_dir": 1,
-        "n": 3,
+        "n": 1,
         "tone": 1.0,
-        "weight": 6.6
+        "weight": 3.0
       },
       "JP": {
         "driver": "Gross Domestic Product (QoQ)",
@@ -2201,12 +2187,12 @@
         "tone": 1.0,
         "weight": 3.0
       },
-      "TR": {
-        "driver": "Consumer Price Index (YoY)",
+      "MX": {
+        "driver": "Headline Inflation",
         "driver_dir": -1,
         "n": 1,
         "tone": -1.0,
-        "weight": 3.0
+        "weight": 0.8
       },
       "UK": {
         "driver": "BRC Like-For-Like Retail Sales (YoY)",
@@ -2218,16 +2204,12 @@
       "US": {
         "driver": "Nonfarm Payrolls",
         "driver_dir": -1,
-        "n": 10,
-        "tone": -0.026,
-        "weight": 19.1
+        "n": 6,
+        "tone": -0.231,
+        "weight": 13.0
       }
     },
     "trends": {
-      "AU": {
-        "dir": 1,
-        "streak": 1
-      },
       "CA": {
         "dir": 1,
         "streak": 2
@@ -2237,16 +2219,12 @@
         "streak": 2
       },
       "DE": {
-        "dir": 1,
-        "streak": 1
-      },
-      "EMU": {
-        "dir": 1,
-        "streak": 1
-      },
-      "ES": {
         "dir": -1,
         "streak": 3
+      },
+      "EMU": {
+        "dir": -1,
+        "streak": 2
       },
       "IN": {
         "dir": 1,
@@ -2260,17 +2238,17 @@
         "dir": 1,
         "streak": 1
       },
-      "TR": {
+      "MX": {
         "dir": -1,
-        "streak": 2
+        "streak": 1
       },
       "UK": {
         "dir": -1,
         "streak": 1
       },
       "US": {
-        "dir": 0,
-        "streak": 0
+        "dir": -1,
+        "streak": 1
       }
     },
     "week": "2026-W50"

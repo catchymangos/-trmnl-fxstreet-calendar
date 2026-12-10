@@ -98,17 +98,6 @@
     "unit": "%",
     "worse": false
   },
-  "AU|Consumer Inflation Expectations|2026-09-10": {
-    "actual": "4.9",
-    "better": false,
-    "consensus": "",
-    "country": "AU",
-    "date": "2026-09-10",
-    "indicator": "Consumer Inflation Expectations",
-    "previous": "4.9",
-    "unit": "%",
-    "worse": false
-  },
   "AU|Consumer Inflation Expectations|2026-10-08": {
     "actual": "5.3",
     "better": false,
@@ -821,6 +810,17 @@
     "date": "2026-10-28",
     "indicator": "Rate Decision",
     "previous": "2.25",
+    "unit": "%",
+    "worse": false
+  },
+  "CA|Rate Decision|2026-12-09": {
+    "actual": "2.75",
+    "better": false,
+    "consensus": "2.75",
+    "country": "CA",
+    "date": "2026-12-09",
+    "indicator": "Rate Decision",
+    "previous": "2.5",
     "unit": "%",
     "worse": false
   },
@@ -1737,17 +1737,6 @@
     "unit": "%",
     "worse": true
   },
-  "DE|Inflation|2026-09-10": {
-    "actual": "0.2",
-    "better": false,
-    "consensus": "0.2",
-    "country": "DE",
-    "date": "2026-09-10",
-    "indicator": "Inflation",
-    "previous": "0.2",
-    "unit": "%",
-    "worse": false
-  },
   "DE|Inflation|2026-09-30": {
     "actual": "0.6",
     "better": true,
@@ -2023,6 +2012,17 @@
     "unit": "\u20ac",
     "worse": true
   },
+  "DE|Trade Balance|2026-12-09": {
+    "actual": "11.9",
+    "better": false,
+    "consensus": "16.4",
+    "country": "DE",
+    "date": "2026-12-09",
+    "indicator": "Trade Balance",
+    "previous": "15.6",
+    "unit": "\u20ac",
+    "worse": true
+  },
   "DE|Unemployment Rate|2026-09-30": {
     "actual": "6.4",
     "better": false,
@@ -2221,17 +2221,6 @@
     "unit": "",
     "worse": false
   },
-  "EMU|ECB Main Refinancing Operations Rate|2026-09-10": {
-    "actual": "2.65",
-    "better": false,
-    "consensus": "2.65",
-    "country": "EMU",
-    "date": "2026-09-10",
-    "indicator": "ECB Main Refinancing Operations Rate",
-    "previous": "2.4",
-    "unit": "%",
-    "worse": false
-  },
   "EMU|ECB Main Refinancing Operations Rate|2026-10-29": {
     "actual": "2.65",
     "better": false,
@@ -2240,17 +2229,6 @@
     "date": "2026-10-29",
     "indicator": "ECB Main Refinancing Operations Rate",
     "previous": "2.65",
-    "unit": "%",
-    "worse": false
-  },
-  "EMU|ECB Rate On Deposit Facility|2026-09-10": {
-    "actual": "2.5",
-    "better": false,
-    "consensus": "2.5",
-    "country": "EMU",
-    "date": "2026-09-10",
-    "indicator": "ECB Rate On Deposit Facility",
-    "previous": "2.25",
     "unit": "%",
     "worse": false
   },
@@ -3078,17 +3056,6 @@
     "previous": "46.2",
     "unit": "",
     "worse": true
-  },
-  "ID|Consumer Confidence|2026-09-10": {
-    "actual": "118.5",
-    "better": false,
-    "consensus": "",
-    "country": "ID",
-    "date": "2026-09-10",
-    "indicator": "Consumer Confidence",
-    "previous": "116.8",
-    "unit": "",
-    "worse": false
   },
   "ID|Consumer Confidence|2026-10-08": {
     "actual": "118.1",
@@ -3926,6 +3893,17 @@
     "unit": "%",
     "worse": false
   },
+  "MX|Headline Inflation|2026-12-09": {
+    "actual": "0.78",
+    "better": false,
+    "consensus": "0.82",
+    "country": "MX",
+    "date": "2026-12-09",
+    "indicator": "Headline Inflation",
+    "previous": "0.65",
+    "unit": "%",
+    "worse": true
+  },
   "MX|Rate Decision|2026-09-24": {
     "actual": "6.5",
     "better": false,
@@ -4034,17 +4012,6 @@
     "indicator": "Building Permits s.a.",
     "previous": "-7.9",
     "unit": "%",
-    "worse": false
-  },
-  "NZ|Business NZ PMI|2026-09-10": {
-    "actual": "53.1",
-    "better": false,
-    "consensus": "",
-    "country": "NZ",
-    "date": "2026-09-10",
-    "indicator": "Business NZ PMI",
-    "previous": "54.3",
-    "unit": "",
     "worse": false
   },
   "NZ|Business NZ PMI|2026-10-15": {
@@ -4409,17 +4376,6 @@
     "previous": "29.77",
     "unit": "%",
     "worse": true
-  },
-  "TR|Rate Decision|2026-09-10": {
-    "actual": "37",
-    "better": false,
-    "consensus": "37",
-    "country": "TR",
-    "date": "2026-09-10",
-    "indicator": "Rate Decision",
-    "previous": "37",
-    "unit": "%",
-    "worse": false
   },
   "TR|Rate Decision|2026-10-22": {
     "actual": "36.0",
@@ -5686,17 +5642,6 @@
     "unit": "%",
     "worse": false
   },
-  "US|Existing Home Sales Change|2026-09-10": {
-    "actual": "-2",
-    "better": false,
-    "consensus": "",
-    "country": "US",
-    "date": "2026-09-10",
-    "indicator": "Existing Home Sales Change",
-    "previous": "-1.7",
-    "unit": "%",
-    "worse": false
-  },
   "US|Existing Home Sales Change|2026-10-13": {
     "actual": "1.5",
     "better": false,
@@ -5716,6 +5661,17 @@
     "date": "2026-11-12",
     "indicator": "Existing Home Sales Change",
     "previous": "1.5",
+    "unit": "%",
+    "worse": false
+  },
+  "US|Existing Home Sales Change|2026-12-09": {
+    "actual": "-6.2",
+    "better": false,
+    "consensus": "",
+    "country": "US",
+    "date": "2026-12-09",
+    "indicator": "Existing Home Sales Change",
+    "previous": "-5.5",
     "unit": "%",
     "worse": false
   },
@@ -6082,17 +6038,6 @@
     "unit": "%",
     "worse": true
   },
-  "US|Initial Jobless Claims|2026-09-10": {
-    "actual": "206",
-    "better": false,
-    "consensus": "205",
-    "country": "US",
-    "date": "2026-09-10",
-    "indicator": "Initial Jobless Claims",
-    "previous": "206",
-    "unit": "",
-    "worse": true
-  },
   "US|Initial Jobless Claims|2026-09-17": {
     "actual": "196",
     "better": true,
@@ -6236,6 +6181,17 @@
     "unit": "%",
     "worse": false
   },
+  "US|Interest Rate Projections - 1st year|2026-12-09": {
+    "actual": "4.6",
+    "better": false,
+    "consensus": "",
+    "country": "US",
+    "date": "2026-12-09",
+    "indicator": "Interest Rate Projections - 1st year",
+    "previous": "4.1",
+    "unit": "%",
+    "worse": false
+  },
   "US|Interest Rate Projections - 2nd year|2026-09-16": {
     "actual": "3.9",
     "better": false,
@@ -6244,6 +6200,17 @@
     "date": "2026-09-16",
     "indicator": "Interest Rate Projections - 2nd year",
     "previous": "3.4",
+    "unit": "%",
+    "worse": false
+  },
+  "US|Interest Rate Projections - 2nd year|2026-12-09": {
+    "actual": "4.1",
+    "better": false,
+    "consensus": "",
+    "country": "US",
+    "date": "2026-12-09",
+    "indicator": "Interest Rate Projections - 2nd year",
+    "previous": "3.9",
     "unit": "%",
     "worse": false
   },
@@ -6258,6 +6225,17 @@
     "unit": "%",
     "worse": false
   },
+  "US|Interest Rate Projections - 3rd year|2026-12-09": {
+    "actual": "3.6",
+    "better": false,
+    "consensus": "",
+    "country": "US",
+    "date": "2026-12-09",
+    "indicator": "Interest Rate Projections - 3rd year",
+    "previous": "3.6",
+    "unit": "%",
+    "worse": false
+  },
   "US|Interest Rate Projections - Current|2026-09-16": {
     "actual": "4.1",
     "better": false,
@@ -6269,6 +6247,17 @@
     "unit": "%",
     "worse": false
   },
+  "US|Interest Rate Projections - Current|2026-12-09": {
+    "actual": "4.1",
+    "better": false,
+    "consensus": "",
+    "country": "US",
+    "date": "2026-12-09",
+    "indicator": "Interest Rate Projections - Current",
+    "previous": "4.1",
+    "unit": "%",
+    "worse": false
+  },
   "US|Interest Rate Projections - Longer|2026-09-16": {
     "actual": "3.2",
     "better": false,
@@ -6277,6 +6266,17 @@
     "date": "2026-09-16",
     "indicator": "Interest Rate Projections - Longer",
     "previous": "3.1",
+    "unit": "%",
+    "worse": false
+  },
+  "US|Interest Rate Projections - Longer|2026-12-09": {
+    "actual": "3.4",
+    "better": false,
+    "consensus": "",
+    "country": "US",
+    "date": "2026-12-09",
+    "indicator": "Interest Rate Projections - Longer",
+    "previous": "3.2",
     "unit": "%",
     "worse": false
   },
@@ -6720,17 +6720,6 @@
     "unit": "%",
     "worse": false
   },
-  "US|PPI|2026-09-10": {
-    "actual": "0.4",
-    "better": true,
-    "consensus": "0.4",
-    "country": "US",
-    "date": "2026-09-10",
-    "indicator": "PPI",
-    "previous": "0",
-    "unit": "%",
-    "worse": false
-  },
   "US|PPI|2026-10-15": {
     "actual": "1.3",
     "better": true,
@@ -6968,6 +6957,17 @@
     "consensus": "4.0",
     "country": "US",
     "date": "2026-10-28",
+    "indicator": "Rate Decision",
+    "previous": "4.0",
+    "unit": "%",
+    "worse": false
+  },
+  "US|Rate Decision|2026-12-09": {
+    "actual": "4.25",
+    "better": false,
+    "consensus": "4.25",
+    "country": "US",
+    "date": "2026-12-09",
     "indicator": "Rate Decision",
     "previous": "4.0",
     "unit": "%",
