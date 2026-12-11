@@ -2136,15 +2136,8 @@
     "week": "2026-W49"
   },
   "2026-W50": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "rows": {
-      "CA": {
-        "driver": "Net Change in Employment",
-        "driver_dir": 1,
-        "n": 3,
-        "tone": 0.667,
-        "weight": 10.8
-      },
       "CN": {
         "driver": "Trade Balance CNY",
         "driver_dir": 1,
@@ -2159,18 +2152,11 @@
         "tone": -1.0,
         "weight": 4.4
       },
-      "EMU": {
-        "driver": "Retail Sales (YoY)",
+      "FR": {
+        "driver": "Consumer Price Index (EU norm) (YoY)",
         "driver_dir": -1,
         "n": 1,
         "tone": -1.0,
-        "weight": 2.7
-      },
-      "IN": {
-        "driver": "RBI Interest Rate Decision (Repo Rate)",
-        "driver_dir": 1,
-        "n": 1,
-        "tone": 1.0,
         "weight": 3.0
       },
       "JP": {
@@ -2195,25 +2181,21 @@
         "weight": 0.8
       },
       "UK": {
-        "driver": "BRC Like-For-Like Retail Sales (YoY)",
+        "driver": "Gross Domestic Product (MoM)",
         "driver_dir": -1,
-        "n": 1,
-        "tone": -1.0,
-        "weight": 1.8
+        "n": 4,
+        "tone": -0.514,
+        "weight": 7.4
       },
       "US": {
-        "driver": "Nonfarm Payrolls",
-        "driver_dir": -1,
-        "n": 8,
-        "tone": -0.205,
-        "weight": 14.6
+        "driver": "Nonfarm Productivity",
+        "driver_dir": 1,
+        "n": 4,
+        "tone": 0.0,
+        "weight": 3.2
       }
     },
     "trends": {
-      "CA": {
-        "dir": 1,
-        "streak": 2
-      },
       "CN": {
         "dir": 1,
         "streak": 2
@@ -2222,13 +2204,9 @@
         "dir": -1,
         "streak": 3
       },
-      "EMU": {
+      "FR": {
         "dir": -1,
-        "streak": 2
-      },
-      "IN": {
-        "dir": 1,
-        "streak": 2
+        "streak": 1
       },
       "JP": {
         "dir": -1,
@@ -2247,8 +2225,8 @@
         "streak": 1
       },
       "US": {
-        "dir": -1,
-        "streak": 1
+        "dir": 0,
+        "streak": 0
       }
     },
     "week": "2026-W50"
