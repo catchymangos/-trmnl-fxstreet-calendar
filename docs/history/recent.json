@@ -4080,17 +4080,6 @@
     "unit": "",
     "worse": false
   },
-  "NZ|Business NZ PSI|2026-09-13": {
-    "actual": "51.2",
-    "better": false,
-    "consensus": "",
-    "country": "NZ",
-    "date": "2026-09-13",
-    "indicator": "Business NZ PSI",
-    "previous": "50.6",
-    "unit": "",
-    "worse": false
-  },
   "NZ|Business NZ PSI|2026-10-18": {
     "actual": "50.9",
     "better": false,
