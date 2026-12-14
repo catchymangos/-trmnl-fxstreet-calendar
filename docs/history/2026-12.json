@@ -604,6 +604,17 @@
     "unit": "%",
     "worse": true
   },
+  "JP|Tankan Survey|2026-12-13": {
+    "actual": "11.4",
+    "better": true,
+    "consensus": "",
+    "country": "JP",
+    "date": "2026-12-13",
+    "indicator": "Tankan Survey",
+    "previous": "11.3",
+    "unit": "%",
+    "worse": false
+  },
   "KR|GDP|2026-12-08": {
     "actual": "1.1",
     "better": true,
@@ -645,6 +656,17 @@
     "date": "2026-12-10",
     "indicator": "Business NZ PMI",
     "previous": "54.9",
+    "unit": "",
+    "worse": false
+  },
+  "NZ|Business NZ PSI|2026-12-13": {
+    "actual": "51.0",
+    "better": false,
+    "consensus": "",
+    "country": "NZ",
+    "date": "2026-12-13",
+    "indicator": "Business NZ PSI",
+    "previous": "51.7",
     "unit": "",
     "worse": false
   },

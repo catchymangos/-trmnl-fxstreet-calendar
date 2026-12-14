@@ -593,17 +593,6 @@
     "unit": "",
     "worse": false
   },
-  "CA|CPI|2026-09-14": {
-    "actual": "0.1",
-    "better": false,
-    "consensus": "0.2",
-    "country": "CA",
-    "date": "2026-09-14",
-    "indicator": "CPI",
-    "previous": "0.2",
-    "unit": "%",
-    "worse": true
-  },
   "CA|CPI|2026-10-19": {
     "actual": "0.0",
     "better": false,
@@ -3794,6 +3783,17 @@
     "unit": "%",
     "worse": true
   },
+  "JP|Tankan Survey|2026-12-13": {
+    "actual": "11.4",
+    "better": true,
+    "consensus": "",
+    "country": "JP",
+    "date": "2026-12-13",
+    "indicator": "Tankan Survey",
+    "previous": "11.3",
+    "unit": "%",
+    "worse": false
+  },
   "JP|Trade Balance|2026-09-15": {
     "actual": "-840.6",
     "better": false,
@@ -4099,6 +4099,17 @@
     "date": "2026-11-15",
     "indicator": "Business NZ PSI",
     "previous": "50.9",
+    "unit": "",
+    "worse": false
+  },
+  "NZ|Business NZ PSI|2026-12-13": {
+    "actual": "51.0",
+    "better": false,
+    "consensus": "",
+    "country": "NZ",
+    "date": "2026-12-13",
+    "indicator": "Business NZ PSI",
+    "previous": "51.7",
     "unit": "",
     "worse": false
   },
