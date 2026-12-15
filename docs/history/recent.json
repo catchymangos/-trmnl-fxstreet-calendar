@@ -582,6 +582,17 @@
     "unit": "%",
     "worse": false
   },
+  "AU|Westpac Consumer Confidence|2026-12-14": {
+    "actual": "6.7",
+    "better": false,
+    "consensus": "",
+    "country": "AU",
+    "date": "2026-12-14",
+    "indicator": "Westpac Consumer Confidence",
+    "previous": "-2.7",
+    "unit": "%",
+    "worse": false
+  },
   "CA|BoC's Governor Macklem speech|2026-11-03": {
     "actual": "0.0",
     "better": false,
@@ -614,6 +625,17 @@
     "previous": "0.0",
     "unit": "%",
     "worse": false
+  },
+  "CA|CPI|2026-12-14": {
+    "actual": "-0.3",
+    "better": false,
+    "consensus": "",
+    "country": "CA",
+    "date": "2026-12-14",
+    "indicator": "CPI",
+    "previous": "0.4",
+    "unit": "%",
+    "worse": true
   },
   "CA|Current Account|2026-11-27": {
     "actual": "4.48",
@@ -1165,17 +1187,6 @@
     "unit": "%",
     "worse": false
   },
-  "CN|Industrial Production|2026-09-15": {
-    "actual": "5.2",
-    "better": true,
-    "consensus": "4.8",
-    "country": "CN",
-    "date": "2026-09-15",
-    "indicator": "Industrial Production",
-    "previous": "4.5",
-    "unit": "%",
-    "worse": false
-  },
   "CN|Industrial Production|2026-10-19": {
     "actual": "5.5",
     "better": true,
@@ -1318,17 +1329,6 @@
     "previous": "3.0",
     "unit": "%",
     "worse": false
-  },
-  "CN|Retail Sales|2026-09-15": {
-    "actual": "0.4",
-    "better": false,
-    "consensus": "0.8",
-    "country": "CN",
-    "date": "2026-09-15",
-    "indicator": "Retail Sales",
-    "previous": "0.6",
-    "unit": "%",
-    "worse": true
   },
   "CN|Retail Sales|2026-10-19": {
     "actual": "1.1",
@@ -2067,17 +2067,6 @@
     "unit": "%",
     "worse": false
   },
-  "DE|ZEW Current Conditions|2026-09-15": {
-    "actual": "-47.1",
-    "better": true,
-    "consensus": "-52.2",
-    "country": "DE",
-    "date": "2026-09-15",
-    "indicator": "ZEW Current Conditions",
-    "previous": "-61.1",
-    "unit": "",
-    "worse": false
-  },
   "DE|ZEW Current Conditions|2026-10-20": {
     "actual": "-35.9",
     "better": true,
@@ -2099,17 +2088,6 @@
     "previous": "-35.9",
     "unit": "",
     "worse": false
-  },
-  "DE|ZEW Sentiment|2026-09-15": {
-    "actual": "34.7",
-    "better": false,
-    "consensus": "37",
-    "country": "DE",
-    "date": "2026-09-15",
-    "indicator": "ZEW Sentiment",
-    "previous": "34.2",
-    "unit": "",
-    "worse": true
   },
   "DE|ZEW Sentiment|2026-10-20": {
     "actual": "28.1",
@@ -2705,17 +2683,6 @@
     "unit": "%",
     "worse": true
   },
-  "EMU|ZEW Sentiment|2026-09-15": {
-    "actual": "25.8",
-    "better": false,
-    "consensus": "39.9",
-    "country": "EMU",
-    "date": "2026-09-15",
-    "indicator": "ZEW Sentiment",
-    "previous": "31.4",
-    "unit": "",
-    "worse": true
-  },
   "EMU|ZEW Sentiment|2026-10-20": {
     "actual": "18.5",
     "better": false,
@@ -2757,17 +2724,6 @@
     "date": "2026-10-30",
     "indicator": "GDP",
     "previous": "0.7",
-    "unit": "%",
-    "worse": false
-  },
-  "ES|Inflation|2026-09-15": {
-    "actual": "4.6",
-    "better": true,
-    "consensus": "4.5",
-    "country": "ES",
-    "date": "2026-09-15",
-    "indicator": "Inflation",
-    "previous": "4.5",
     "unit": "%",
     "worse": false
   },
@@ -2890,17 +2846,6 @@
     "indicator": "Services PMI",
     "previous": "57.2",
     "unit": "",
-    "worse": true
-  },
-  "FR|CPI|2026-09-15": {
-    "actual": "2.6",
-    "better": false,
-    "consensus": "2.7",
-    "country": "FR",
-    "date": "2026-09-15",
-    "indicator": "CPI",
-    "previous": "2.7",
-    "unit": "%",
     "worse": true
   },
   "FR|CPI|2026-09-30": {
@@ -3530,17 +3475,6 @@
     "unit": "\u00a5",
     "worse": true
   },
-  "JP|Exports|2026-09-15": {
-    "actual": "19.3",
-    "better": true,
-    "consensus": "18.2",
-    "country": "JP",
-    "date": "2026-09-15",
-    "indicator": "Exports",
-    "previous": "23.2",
-    "unit": "%",
-    "worse": false
-  },
   "JP|Exports|2026-10-20": {
     "actual": "16.7",
     "better": false,
@@ -3584,17 +3518,6 @@
     "previous": "0.0",
     "unit": "%",
     "worse": true
-  },
-  "JP|Imports|2026-09-15": {
-    "actual": "28",
-    "better": true,
-    "consensus": "26.3",
-    "country": "JP",
-    "date": "2026-09-15",
-    "indicator": "Imports",
-    "previous": "27.8",
-    "unit": "%",
-    "worse": false
   },
   "JP|Imports|2026-10-20": {
     "actual": "18.9",
@@ -3793,17 +3716,6 @@
     "previous": "11.3",
     "unit": "%",
     "worse": false
-  },
-  "JP|Trade Balance|2026-09-15": {
-    "actual": "-840.6",
-    "better": false,
-    "consensus": "",
-    "country": "JP",
-    "date": "2026-09-15",
-    "indicator": "Trade Balance",
-    "previous": "-686",
-    "unit": "\u00a5",
-    "worse": true
   },
   "JP|Trade Balance|2026-10-20": {
     "actual": "-704.0",
@@ -4333,17 +4245,6 @@
     "unit": "%",
     "worse": true
   },
-  "NZ|Westpac Consumer Survey|2026-09-15": {
-    "actual": "89.5",
-    "better": false,
-    "consensus": "",
-    "country": "NZ",
-    "date": "2026-09-15",
-    "indicator": "Westpac Consumer Survey",
-    "previous": "80.4",
-    "unit": "",
-    "worse": false
-  },
   "RU|Rate Decision|2026-10-23": {
     "actual": "14.0",
     "better": false,
@@ -4531,17 +4432,6 @@
     "unit": "%",
     "worse": true
   },
-  "UK|Claimant Count Change|2026-09-15": {
-    "actual": "27.8",
-    "better": false,
-    "consensus": "8.3",
-    "country": "UK",
-    "date": "2026-09-15",
-    "indicator": "Claimant Count Change",
-    "previous": "-11",
-    "unit": "",
-    "worse": true
-  },
   "UK|Claimant Count Change|2026-10-20": {
     "actual": "30.3",
     "better": false,
@@ -4563,17 +4453,6 @@
     "previous": "30.3",
     "unit": "",
     "worse": true
-  },
-  "UK|Claimant Count Rate|2026-09-15": {
-    "actual": "4.4",
-    "better": false,
-    "consensus": "",
-    "country": "UK",
-    "date": "2026-09-15",
-    "indicator": "Claimant Count Rate",
-    "previous": "4.3",
-    "unit": "%",
-    "worse": false
   },
   "UK|Claimant Count Rate|2026-10-20": {
     "actual": "4.4",
@@ -4672,17 +4551,6 @@
     "indicator": "Core PPI",
     "previous": "0.2",
     "unit": "%",
-    "worse": false
-  },
-  "UK|Employment Change|2026-09-15": {
-    "actual": "67",
-    "better": false,
-    "consensus": "",
-    "country": "UK",
-    "date": "2026-09-15",
-    "indicator": "Employment Change",
-    "previous": "83",
-    "unit": "",
     "worse": false
   },
   "UK|Employment Change|2026-10-20": {
@@ -5103,17 +4971,6 @@
     "unit": "",
     "worse": true
   },
-  "UK|Unemployment Rate|2026-09-15": {
-    "actual": "4.9",
-    "better": true,
-    "consensus": "5",
-    "country": "UK",
-    "date": "2026-09-15",
-    "indicator": "Unemployment Rate",
-    "previous": "4.9",
-    "unit": "%",
-    "worse": false
-  },
   "UK|Unemployment Rate|2026-10-20": {
     "actual": "4.7",
     "better": true,
@@ -5133,17 +4990,6 @@
     "date": "2026-11-17",
     "indicator": "Unemployment Rate",
     "previous": "4.7",
-    "unit": "%",
-    "worse": false
-  },
-  "UK|Wage Growth|2026-09-15": {
-    "actual": "3.5",
-    "better": false,
-    "consensus": "3.5",
-    "country": "UK",
-    "date": "2026-09-15",
-    "indicator": "Wage Growth",
-    "previous": "3.5",
     "unit": "%",
     "worse": false
   },
@@ -5168,17 +5014,6 @@
     "previous": "3.7",
     "unit": "%",
     "worse": true
-  },
-  "US|ADP Jobs|2026-09-15": {
-    "actual": "16.25",
-    "better": false,
-    "consensus": "",
-    "country": "US",
-    "date": "2026-09-15",
-    "indicator": "ADP Jobs",
-    "previous": "12",
-    "unit": "",
-    "worse": false
   },
   "US|ADP Jobs|2026-09-22": {
     "actual": "20",
@@ -6598,17 +6433,6 @@
     "previous": "-404.1",
     "unit": "$",
     "worse": false
-  },
-  "US|NY Empire State Manufacturing Index|2026-09-15": {
-    "actual": "7.6",
-    "better": false,
-    "consensus": "14.75",
-    "country": "US",
-    "date": "2026-09-15",
-    "indicator": "NY Empire State Manufacturing Index",
-    "previous": "20.6",
-    "unit": "",
-    "worse": true
   },
   "US|NY Empire State Manufacturing Index|2026-10-15": {
     "actual": "25.5",

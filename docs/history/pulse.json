@@ -2232,34 +2232,34 @@
     "week": "2026-W50"
   },
   "2026-W51": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "rows": {
+      "CA": {
+        "driver": "Consumer Price Index (YoY)",
+        "driver_dir": -1,
+        "n": 3,
+        "tone": -1.0,
+        "weight": 10.5
+      },
       "CN": {
-        "driver": "Trade Balance CNY",
+        "driver": "Producer Price Index (YoY)",
         "driver_dir": 1,
-        "n": 5,
-        "tone": 0.257,
-        "weight": 7.0
+        "n": 1,
+        "tone": 1.0,
+        "weight": 1.8
       },
       "DE": {
-        "driver": "Industrial Production s.a. (MoM)",
+        "driver": "Trade Balance s.a.",
         "driver_dir": -1,
-        "n": 2,
+        "n": 1,
         "tone": -1.0,
-        "weight": 3.6
+        "weight": 1.8
       },
       "FR": {
         "driver": "Consumer Price Index (EU norm) (YoY)",
         "driver_dir": -1,
         "n": 1,
         "tone": -1.0,
-        "weight": 3.0
-      },
-      "KR": {
-        "driver": "Gross Domestic Product Growth (QoQ)",
-        "driver_dir": 1,
-        "n": 1,
-        "tone": 1.0,
         "weight": 3.0
       },
       "MX": {
@@ -2272,19 +2272,23 @@
       "UK": {
         "driver": "Gross Domestic Product (MoM)",
         "driver_dir": -1,
-        "n": 4,
-        "tone": -0.514,
-        "weight": 7.4
+        "n": 3,
+        "tone": -0.357,
+        "weight": 5.6
       },
       "US": {
-        "driver": "Nonfarm Productivity",
-        "driver_dir": 1,
-        "n": 4,
+        "driver": "Initial Jobless Claims",
+        "driver_dir": -1,
+        "n": 2,
         "tone": 0.0,
-        "weight": 3.2
+        "weight": 1.6
       }
     },
     "trends": {
+      "CA": {
+        "dir": -1,
+        "streak": 1
+      },
       "CN": {
         "dir": 1,
         "streak": 3
@@ -2295,10 +2299,6 @@
       },
       "FR": {
         "dir": -1,
-        "streak": 2
-      },
-      "KR": {
-        "dir": 1,
         "streak": 2
       },
       "MX": {
