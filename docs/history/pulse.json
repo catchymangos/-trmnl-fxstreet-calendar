@@ -2283,6 +2283,13 @@
         "tone": -0.529,
         "weight": 3.4
       },
+      "NZ": {
+        "driver": "Gross Domestic Product (QoQ)",
+        "driver_dir": -1,
+        "n": 2,
+        "tone": -1.0,
+        "weight": 9.0
+      },
       "UK": {
         "driver": "ILO Unemployment Rate (3M)",
         "driver_dir": -1,
@@ -2326,6 +2333,10 @@
       "JP": {
         "dir": -1,
         "streak": 2
+      },
+      "NZ": {
+        "dir": -1,
+        "streak": 1
       },
       "UK": {
         "dir": -1,

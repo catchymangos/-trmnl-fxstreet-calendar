@@ -978,6 +978,17 @@
     "unit": "",
     "worse": false
   },
+  "NZ|GDP|2026-12-16": {
+    "actual": "0.3",
+    "better": false,
+    "consensus": "0.5",
+    "country": "NZ",
+    "date": "2026-12-16",
+    "indicator": "GDP",
+    "previous": "0.2",
+    "unit": "%",
+    "worse": true
+  },
   "NZ|Rate Decision|2026-12-09": {
     "actual": "3.0",
     "better": false,

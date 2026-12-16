@@ -8484,34 +8484,6 @@
     "worse": false
   },
   {
-    "id": "a76c0098-786a-4a3b-a22f-2eea9ddfb19f",
-    "name": "Consumer Price Index (MoM)",
-    "country": "RU",
-    "date_utc": "2026-12-16T16:00:00Z",
-    "impact": "Low",
-    "actual": "0.8",
-    "consensus": "0.8",
-    "previous": "1.0",
-    "unit": "%",
-    "currency": "RUB",
-    "better": false,
-    "worse": false
-  },
-  {
-    "id": "c2088338-53d7-4fef-ac13-0c2fff89bb5c",
-    "name": "Producer Price Index (MoM)",
-    "country": "RU",
-    "date_utc": "2026-12-16T16:00:00Z",
-    "impact": "Low",
-    "actual": "",
-    "consensus": "",
-    "previous": "2.5",
-    "unit": "%",
-    "currency": "RUB",
-    "better": false,
-    "worse": false
-  },
-  {
     "id": "1cffee5f-b7b9-42d6-9b76-b79078f6cc3e",
     "name": "Producer Price Index (YoY)",
     "country": "RU",
@@ -8531,12 +8503,12 @@
     "country": "AR",
     "date_utc": "2026-12-16T19:00:00Z",
     "impact": "Low",
-    "actual": "",
+    "actual": "-1.3",
     "consensus": "-1.4",
     "previous": "2.0",
     "unit": "%",
     "currency": "ARS",
-    "better": false,
+    "better": true,
     "worse": false
   },
   {
@@ -8545,13 +8517,13 @@
     "country": "NZ",
     "date_utc": "2026-12-16T21:45:00Z",
     "impact": "High",
-    "actual": "",
+    "actual": "0.3",
     "consensus": "0.5",
     "previous": "0.2",
     "unit": "%",
     "currency": "NZD",
     "better": false,
-    "worse": false
+    "worse": true
   },
   {
     "id": "8853b60a-524a-4cd2-8a6e-09a140e6ea58",
@@ -8559,13 +8531,13 @@
     "country": "NZ",
     "date_utc": "2026-12-16T21:45:00Z",
     "impact": "High",
-    "actual": "",
+    "actual": "1.7",
     "consensus": "2.1",
     "previous": "2.6",
     "unit": "%",
     "currency": "NZD",
     "better": false,
-    "worse": false
+    "worse": true
   },
   {
     "id": "4bca0f8b-fcec-474c-b50f-f591129e702b",

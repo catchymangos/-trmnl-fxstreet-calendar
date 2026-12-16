@@ -4344,6 +4344,17 @@
     "unit": "$",
     "worse": false
   },
+  "NZ|GDP|2026-12-16": {
+    "actual": "0.3",
+    "better": false,
+    "consensus": "0.5",
+    "country": "NZ",
+    "date": "2026-12-16",
+    "indicator": "GDP",
+    "previous": "0.2",
+    "unit": "%",
+    "worse": true
+  },
   "NZ|Imports|2026-09-17": {
     "actual": "8",
     "better": false,
