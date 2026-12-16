@@ -2232,7 +2232,7 @@
     "week": "2026-W50"
   },
   "2026-W51": {
-    "date": "2026-12-15",
+    "date": "2026-12-16",
     "rows": {
       "CA": {
         "driver": "Consumer Price Index (YoY)",
@@ -2242,18 +2242,25 @@
         "weight": 10.5
       },
       "CN": {
-        "driver": "Producer Price Index (YoY)",
-        "driver_dir": 1,
-        "n": 1,
-        "tone": 1.0,
-        "weight": 1.8
+        "driver": "Industrial Production (YoY)",
+        "driver_dir": -1,
+        "n": 2,
+        "tone": -1.0,
+        "weight": 5.4
       },
       "DE": {
-        "driver": "Trade Balance s.a.",
+        "driver": "ZEW Survey \u2013 Current Situation",
         "driver_dir": -1,
-        "n": 1,
+        "n": 2,
         "tone": -1.0,
-        "weight": 1.8
+        "weight": 1.6
+      },
+      "EMU": {
+        "driver": "Industrial Production s.a. (MoM)",
+        "driver_dir": 1,
+        "n": 2,
+        "tone": 0.385,
+        "weight": 2.6
       },
       "FR": {
         "driver": "Consumer Price Index (EU norm) (YoY)",
@@ -2262,26 +2269,26 @@
         "tone": -1.0,
         "weight": 3.0
       },
-      "MX": {
-        "driver": "Headline Inflation",
-        "driver_dir": -1,
-        "n": 1,
-        "tone": -1.0,
-        "weight": 0.8
+      "JP": {
+        "driver": "Merchandise Trade Balance Total",
+        "driver_dir": 1,
+        "n": 3,
+        "tone": 0.529,
+        "weight": 3.4
       },
       "UK": {
-        "driver": "Gross Domestic Product (MoM)",
+        "driver": "ILO Unemployment Rate (3M)",
         "driver_dir": -1,
-        "n": 3,
-        "tone": -0.357,
-        "weight": 5.6
+        "n": 6,
+        "tone": -0.542,
+        "weight": 13.1
       },
       "US": {
-        "driver": "Initial Jobless Claims",
+        "driver": "Producer Price Index ex Food & Energy (YoY)",
         "driver_dir": -1,
-        "n": 2,
-        "tone": 0.0,
-        "weight": 1.6
+        "n": 7,
+        "tone": -0.01,
+        "weight": 10.5
       }
     },
     "trends": {
@@ -2290,20 +2297,24 @@
         "streak": 1
       },
       "CN": {
-        "dir": 1,
-        "streak": 3
+        "dir": -1,
+        "streak": 1
       },
       "DE": {
         "dir": -1,
         "streak": 4
       },
+      "EMU": {
+        "dir": 1,
+        "streak": 1
+      },
       "FR": {
         "dir": -1,
         "streak": 2
       },
-      "MX": {
-        "dir": -1,
-        "streak": 2
+      "JP": {
+        "dir": 1,
+        "streak": 1
       },
       "UK": {
         "dir": -1,
