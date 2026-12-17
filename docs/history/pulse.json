@@ -2232,8 +2232,15 @@
     "week": "2026-W50"
   },
   "2026-W51": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "rows": {
+      "AU": {
+        "driver": "Employment Change s.a.",
+        "driver_dir": -1,
+        "n": 3,
+        "tone": -0.082,
+        "weight": 9.8
+      },
       "CA": {
         "driver": "Consumer Price Index (YoY)",
         "driver_dir": -1,
@@ -2251,9 +2258,9 @@
       "DE": {
         "driver": "HCOB Composite PMI",
         "driver_dir": -1,
-        "n": 5,
-        "tone": -1.0,
-        "weight": 9.7
+        "n": 7,
+        "tone": -0.858,
+        "weight": 11.3
       },
       "EMU": {
         "driver": "HCOB Composite PMI",
@@ -2293,19 +2300,23 @@
       "UK": {
         "driver": "ILO Unemployment Rate (3M)",
         "driver_dir": -1,
-        "n": 13,
-        "tone": -0.737,
-        "weight": 36.5
+        "n": 15,
+        "tone": -0.773,
+        "weight": 42.2
       },
       "US": {
         "driver": "Producer Price Index ex Food & Energy (YoY)",
         "driver_dir": -1,
-        "n": 12,
-        "tone": -0.126,
-        "weight": 22.2
+        "n": 10,
+        "tone": -0.136,
+        "weight": 20.6
       }
     },
     "trends": {
+      "AU": {
+        "dir": 0,
+        "streak": 0
+      },
       "CA": {
         "dir": -1,
         "streak": 1

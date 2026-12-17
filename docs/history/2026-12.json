@@ -21,6 +21,28 @@
     "unit": "%",
     "worse": false
   },
+  "AU|Consumer Inflation Expectations|2026-12-17": {
+    "actual": "4.8",
+    "better": false,
+    "consensus": "",
+    "country": "AU",
+    "date": "2026-12-17",
+    "indicator": "Consumer Inflation Expectations",
+    "previous": "5.3",
+    "unit": "%",
+    "worse": false
+  },
+  "AU|Employment Change|2026-12-17": {
+    "actual": "17.9",
+    "better": false,
+    "consensus": "25.0",
+    "country": "AU",
+    "date": "2026-12-17",
+    "indicator": "Employment Change",
+    "previous": "-43.5",
+    "unit": "",
+    "worse": true
+  },
   "AU|Exports|2026-12-03": {
     "actual": "-0.9",
     "better": false,
@@ -129,6 +151,17 @@
     "indicator": "Trade Balance",
     "previous": "2826.0",
     "unit": "",
+    "worse": false
+  },
+  "AU|Unemployment Rate|2026-12-17": {
+    "actual": "4.8",
+    "better": true,
+    "consensus": "4.9",
+    "country": "AU",
+    "date": "2026-12-17",
+    "indicator": "Unemployment Rate",
+    "previous": "4.9",
+    "unit": "%",
     "worse": false
   },
   "AU|Westpac Consumer Confidence|2026-12-14": {
@@ -406,6 +439,17 @@
     "unit": "",
     "worse": true
   },
+  "DE|IFO Business Climate|2026-12-17": {
+    "actual": "90.7",
+    "better": true,
+    "consensus": "90.7",
+    "country": "DE",
+    "date": "2026-12-17",
+    "indicator": "IFO Business Climate",
+    "previous": "90.6",
+    "unit": "",
+    "worse": false
+  },
   "DE|Industrial Production|2026-12-08": {
     "actual": "-2.4",
     "better": false,
@@ -570,6 +614,17 @@
     "previous": "0.3",
     "unit": "%",
     "worse": true
+  },
+  "EMU|Inflation|2026-12-17": {
+    "actual": "-0.7",
+    "better": false,
+    "consensus": "",
+    "country": "EMU",
+    "date": "2026-12-17",
+    "indicator": "Inflation",
+    "previous": "-0.7",
+    "unit": "%",
+    "worse": false
   },
   "EMU|Manufacturing PMI|2026-12-16": {
     "actual": "52.1",
@@ -945,6 +1000,17 @@
     "unit": "%",
     "worse": true
   },
+  "NO|Rate Decision|2026-12-17": {
+    "actual": "4.5",
+    "better": false,
+    "consensus": "4.5",
+    "country": "NO",
+    "date": "2026-12-17",
+    "indicator": "Rate Decision",
+    "previous": "4.5",
+    "unit": "%",
+    "worse": false
+  },
   "NZ|Building Permits s.a.|2026-12-01": {
     "actual": "-1.1",
     "better": false,
@@ -1031,6 +1097,39 @@
     "indicator": "Rate Decision",
     "previous": "36.0",
     "unit": "%",
+    "worse": false
+  },
+  "UK|BoE MPC Vote Rate Cut|2026-12-17": {
+    "actual": "0.0",
+    "better": false,
+    "consensus": "0.0",
+    "country": "UK",
+    "date": "2026-12-17",
+    "indicator": "BoE MPC Vote Rate Cut",
+    "previous": "0.0",
+    "unit": "",
+    "worse": false
+  },
+  "UK|BoE MPC Vote Rate Hike|2026-12-17": {
+    "actual": "4.0",
+    "better": false,
+    "consensus": "5.0",
+    "country": "UK",
+    "date": "2026-12-17",
+    "indicator": "BoE MPC Vote Rate Hike",
+    "previous": "9.0",
+    "unit": "",
+    "worse": true
+  },
+  "UK|BoE MPC Vote Rate Unchanged|2026-12-17": {
+    "actual": "5.0",
+    "better": false,
+    "consensus": "4.0",
+    "country": "UK",
+    "date": "2026-12-17",
+    "indicator": "BoE MPC Vote Rate Unchanged",
+    "previous": "0.0",
+    "unit": "",
     "worse": false
   },
   "UK|CPI|2026-12-16": {
@@ -1175,6 +1274,17 @@
     "previous": "0.6",
     "unit": "%",
     "worse": false
+  },
+  "UK|Rate Decision|2026-12-17": {
+    "actual": "4.0",
+    "better": false,
+    "consensus": "4.25",
+    "country": "UK",
+    "date": "2026-12-17",
+    "indicator": "Rate Decision",
+    "previous": "4.0",
+    "unit": "%",
+    "worse": true
   },
   "UK|Retail Sales|2026-12-08": {
     "actual": "0.2",
