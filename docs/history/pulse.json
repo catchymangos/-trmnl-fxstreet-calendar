@@ -2307,9 +2307,9 @@
       "US": {
         "driver": "Producer Price Index ex Food & Energy (YoY)",
         "driver_dir": -1,
-        "n": 10,
-        "tone": -0.136,
-        "weight": 20.6
+        "n": 15,
+        "tone": -0.211,
+        "weight": 24.6
       }
     },
     "trends": {
@@ -2354,8 +2354,8 @@
         "streak": 2
       },
       "US": {
-        "dir": 0,
-        "streak": 0
+        "dir": -1,
+        "streak": 1
       }
     },
     "week": "2026-W51"
