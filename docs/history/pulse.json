@@ -2258,9 +2258,9 @@
       "DE": {
         "driver": "HCOB Composite PMI",
         "driver_dir": -1,
-        "n": 7,
-        "tone": -0.858,
-        "weight": 11.3
+        "n": 10,
+        "tone": -0.439,
+        "weight": 15.7
       },
       "EMU": {
         "driver": "HCOB Composite PMI",
@@ -2300,9 +2300,9 @@
       "UK": {
         "driver": "ILO Unemployment Rate (3M)",
         "driver_dir": -1,
-        "n": 13,
-        "tone": -0.84,
-        "weight": 37.4
+        "n": 17,
+        "tone": -0.512,
+        "weight": 45.5
       },
       "US": {
         "driver": "Producer Price Index ex Food & Energy (YoY)",

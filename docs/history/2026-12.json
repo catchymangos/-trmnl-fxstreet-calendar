@@ -417,6 +417,17 @@
     "unit": "%",
     "worse": true
   },
+  "DE|GfK Consumer Confidence Survey|2026-12-18": {
+    "actual": "-31.2",
+    "better": false,
+    "consensus": "-29.3",
+    "country": "DE",
+    "date": "2026-12-18",
+    "indicator": "GfK Consumer Confidence Survey",
+    "previous": "-30.2",
+    "unit": "",
+    "worse": true
+  },
   "DE|HCOB Composite PMI|2026-12-03": {
     "actual": "55.9",
     "better": true,
@@ -493,6 +504,17 @@
     "previous": "55.1",
     "unit": "",
     "worse": true
+  },
+  "DE|PPI|2026-12-18": {
+    "actual": "0.4",
+    "better": true,
+    "consensus": "-0.1",
+    "country": "DE",
+    "date": "2026-12-18",
+    "indicator": "PPI",
+    "previous": "1.4",
+    "unit": "%",
+    "worse": false
   },
   "DE|Services PMI|2026-12-03": {
     "actual": "55.1",
@@ -989,6 +1011,17 @@
     "unit": "%",
     "worse": true
   },
+  "JP|Rate Decision|2026-12-18": {
+    "actual": "1.5",
+    "better": false,
+    "consensus": "1.5",
+    "country": "JP",
+    "date": "2026-12-18",
+    "indicator": "Rate Decision",
+    "previous": "1.25",
+    "unit": "%",
+    "worse": false
+  },
   "JP|Tankan Survey|2026-12-13": {
     "actual": "11.4",
     "better": true,
@@ -1141,6 +1174,17 @@
     "indicator": "Trade Balance",
     "previous": "-7.51",
     "unit": "$",
+    "worse": false
+  },
+  "RU|Rate Decision|2026-12-18": {
+    "actual": "14.0",
+    "better": false,
+    "consensus": "14.0",
+    "country": "RU",
+    "date": "2026-12-18",
+    "indicator": "Rate Decision",
+    "previous": "14.0",
+    "unit": "%",
     "worse": false
   },
   "SE|Rate Decision|2026-12-16": {
@@ -1384,6 +1428,17 @@
     "previous": "1.1",
     "unit": "%",
     "worse": true
+  },
+  "UK|Retail Sales|2026-12-18": {
+    "actual": "0.3",
+    "better": true,
+    "consensus": "-0.3",
+    "country": "UK",
+    "date": "2026-12-18",
+    "indicator": "Retail Sales",
+    "previous": "0.7",
+    "unit": "%",
+    "worse": false
   },
   "UK|S&P Global Composite PMI|2026-12-16": {
     "actual": "50.5",
