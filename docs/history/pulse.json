@@ -2244,9 +2244,9 @@
       "CA": {
         "driver": "Consumer Price Index (YoY)",
         "driver_dir": -1,
-        "n": 3,
-        "tone": -1.0,
-        "weight": 10.5
+        "n": 5,
+        "tone": -0.489,
+        "weight": 14.1
       },
       "CN": {
         "driver": "Industrial Production (YoY)",
@@ -2307,9 +2307,9 @@
       "US": {
         "driver": "Producer Price Index ex Food & Energy (YoY)",
         "driver_dir": -1,
-        "n": 15,
-        "tone": -0.211,
-        "weight": 24.6
+        "n": 17,
+        "tone": -0.198,
+        "weight": 26.2
       }
     },
     "trends": {

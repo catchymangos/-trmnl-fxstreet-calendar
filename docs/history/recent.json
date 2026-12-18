@@ -934,6 +934,17 @@
     "unit": "%",
     "worse": false
   },
+  "CA|Retail Sales|2026-12-18": {
+    "actual": "-1.0",
+    "better": true,
+    "consensus": "-1.5",
+    "country": "CA",
+    "date": "2026-12-18",
+    "indicator": "Retail Sales",
+    "previous": "0.8",
+    "unit": "%",
+    "worse": false
+  },
   "CA|Unemployment Rate|2026-10-09": {
     "actual": "6.5",
     "better": false,
@@ -6786,6 +6797,17 @@
     "unit": "",
     "worse": false
   },
+  "US|Michigan Consumer Expectations Index|2026-12-18": {
+    "actual": "58.7",
+    "better": false,
+    "consensus": "58.8",
+    "country": "US",
+    "date": "2026-12-18",
+    "indicator": "Michigan Consumer Expectations Index",
+    "previous": "58.8",
+    "unit": "",
+    "worse": true
+  },
   "US|Michigan Consumer Sentiment Index|2026-09-25": {
     "actual": "48.1",
     "better": true,
@@ -6849,6 +6871,17 @@
     "date": "2026-12-04",
     "indicator": "Michigan Consumer Sentiment Index",
     "previous": "51.5",
+    "unit": "",
+    "worse": false
+  },
+  "US|Michigan Consumer Sentiment Index|2026-12-18": {
+    "actual": "56.4",
+    "better": true,
+    "consensus": "55.8",
+    "country": "US",
+    "date": "2026-12-18",
+    "indicator": "Michigan Consumer Sentiment Index",
+    "previous": "55.7",
     "unit": "",
     "worse": false
   },
@@ -7633,6 +7666,17 @@
     "unit": "%",
     "worse": false
   },
+  "US|UoM 1-year Consumer Inflation Expectations|2026-12-18": {
+    "actual": "3.5",
+    "better": false,
+    "consensus": "3.5",
+    "country": "US",
+    "date": "2026-12-18",
+    "indicator": "UoM 1-year Consumer Inflation Expectations",
+    "previous": "3.5",
+    "unit": "%",
+    "worse": false
+  },
   "US|UoM 5-year Consumer Inflation Expectation|2026-09-25": {
     "actual": "3.4",
     "better": false,
@@ -7696,6 +7740,17 @@
     "date": "2026-12-04",
     "indicator": "UoM 5-year Consumer Inflation Expectation",
     "previous": "3.3",
+    "unit": "%",
+    "worse": false
+  },
+  "US|UoM 5-year Consumer Inflation Expectation|2026-12-18": {
+    "actual": "3.2",
+    "better": false,
+    "consensus": "3.2",
+    "country": "US",
+    "date": "2026-12-18",
+    "indicator": "UoM 5-year Consumer Inflation Expectation",
+    "previous": "3.2",
     "unit": "%",
     "worse": false
   }
