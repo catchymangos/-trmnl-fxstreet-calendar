@@ -923,6 +923,17 @@
     "unit": "",
     "worse": false
   },
+  "JP|CPI|2026-12-17": {
+    "actual": "2.5",
+    "better": false,
+    "consensus": "",
+    "country": "JP",
+    "date": "2026-12-17",
+    "indicator": "CPI",
+    "previous": "2.3",
+    "unit": "%",
+    "worse": false
+  },
   "JP|Current Account n.s.a.|2026-12-07": {
     "actual": "1.903",
     "better": false,
@@ -1022,6 +1033,17 @@
     "unit": "%",
     "worse": true
   },
+  "MX|Rate Decision|2026-12-17": {
+    "actual": "6.25",
+    "better": false,
+    "consensus": "6.25",
+    "country": "MX",
+    "date": "2026-12-17",
+    "indicator": "Rate Decision",
+    "previous": "6.25",
+    "unit": "%",
+    "worse": false
+  },
   "NO|Rate Decision|2026-12-17": {
     "actual": "4.5",
     "better": false,
@@ -1066,6 +1088,17 @@
     "unit": "",
     "worse": false
   },
+  "NZ|Exports|2026-12-17": {
+    "actual": "7.36",
+    "better": false,
+    "consensus": "",
+    "country": "NZ",
+    "date": "2026-12-17",
+    "indicator": "Exports",
+    "previous": "6.95",
+    "unit": "$",
+    "worse": false
+  },
   "NZ|GDP|2026-12-16": {
     "actual": "0.3",
     "better": false,
@@ -1077,6 +1110,17 @@
     "unit": "%",
     "worse": true
   },
+  "NZ|Imports|2026-12-17": {
+    "actual": "8.7",
+    "better": false,
+    "consensus": "",
+    "country": "NZ",
+    "date": "2026-12-17",
+    "indicator": "Imports",
+    "previous": "9.72",
+    "unit": "$",
+    "worse": false
+  },
   "NZ|Rate Decision|2026-12-09": {
     "actual": "3.0",
     "better": false,
@@ -1086,6 +1130,17 @@
     "indicator": "Rate Decision",
     "previous": "2.75",
     "unit": "%",
+    "worse": false
+  },
+  "NZ|Trade Balance|2026-12-17": {
+    "actual": "-8.56",
+    "better": false,
+    "consensus": "",
+    "country": "NZ",
+    "date": "2026-12-17",
+    "indicator": "Trade Balance",
+    "previous": "-7.51",
+    "unit": "$",
     "worse": false
   },
   "SE|Rate Decision|2026-12-16": {
@@ -1240,6 +1295,17 @@
     "indicator": "GDP",
     "previous": "0.2",
     "unit": "%",
+    "worse": true
+  },
+  "UK|GfK Consumer Confidence|2026-12-18": {
+    "actual": "-22.0",
+    "better": false,
+    "consensus": "-21.0",
+    "country": "UK",
+    "date": "2026-12-18",
+    "indicator": "GfK Consumer Confidence",
+    "previous": "-22.0",
+    "unit": "",
     "worse": true
   },
   "UK|Industrial Production|2026-12-11": {
