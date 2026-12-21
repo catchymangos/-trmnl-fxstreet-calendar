@@ -2359,5 +2359,134 @@
       }
     },
     "week": "2026-W51"
+  },
+  "2026-W52": {
+    "date": "2026-12-21",
+    "rows": {
+      "AU": {
+        "driver": "Employment Change s.a.",
+        "driver_dir": -1,
+        "n": 3,
+        "tone": -0.082,
+        "weight": 9.8
+      },
+      "CA": {
+        "driver": "Retail Sales (MoM)",
+        "driver_dir": 1,
+        "n": 2,
+        "tone": 1.0,
+        "weight": 3.6
+      },
+      "CN": {
+        "driver": "Industrial Production (YoY)",
+        "driver_dir": -1,
+        "n": 2,
+        "tone": -1.0,
+        "weight": 5.4
+      },
+      "DE": {
+        "driver": "HCOB Composite PMI",
+        "driver_dir": -1,
+        "n": 10,
+        "tone": -0.439,
+        "weight": 15.7
+      },
+      "EMU": {
+        "driver": "HCOB Composite PMI",
+        "driver_dir": -1,
+        "n": 5,
+        "tone": -0.664,
+        "weight": 10.7
+      },
+      "FR": {
+        "driver": "HCOB Manufacturing PMI",
+        "driver_dir": 1,
+        "n": 2,
+        "tone": 0.0,
+        "weight": 3.6
+      },
+      "IT": {
+        "driver": "Consumer Price Index (YoY)",
+        "driver_dir": -1,
+        "n": 1,
+        "tone": -1.0,
+        "weight": 3.0
+      },
+      "JP": {
+        "driver": "Merchandise Trade Balance Total",
+        "driver_dir": -1,
+        "n": 3,
+        "tone": -0.529,
+        "weight": 3.4
+      },
+      "NZ": {
+        "driver": "Gross Domestic Product (QoQ)",
+        "driver_dir": -1,
+        "n": 2,
+        "tone": -1.0,
+        "weight": 9.0
+      },
+      "UK": {
+        "driver": "ILO Unemployment Rate (3M)",
+        "driver_dir": -1,
+        "n": 17,
+        "tone": -0.512,
+        "weight": 45.5
+      },
+      "US": {
+        "driver": "Producer Price Index ex Food & Energy (YoY)",
+        "driver_dir": -1,
+        "n": 17,
+        "tone": -0.198,
+        "weight": 26.2
+      }
+    },
+    "trends": {
+      "AU": {
+        "dir": 0,
+        "streak": 0
+      },
+      "CA": {
+        "dir": 1,
+        "streak": 1
+      },
+      "CN": {
+        "dir": -1,
+        "streak": 2
+      },
+      "DE": {
+        "dir": -1,
+        "streak": 5
+      },
+      "EMU": {
+        "dir": -1,
+        "streak": 2
+      },
+      "FR": {
+        "dir": 0,
+        "streak": 0
+      },
+      "IT": {
+        "dir": -1,
+        "streak": 2
+      },
+      "JP": {
+        "dir": -1,
+        "streak": 3
+      },
+      "NZ": {
+        "dir": -1,
+        "streak": 2
+      },
+      "UK": {
+        "dir": -1,
+        "streak": 3
+      },
+      "US": {
+        "dir": -1,
+        "streak": 2
+      }
+    },
+    "week": "2026-W52"
   }
 }

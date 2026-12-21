@@ -1385,17 +1385,6 @@
     "unit": "%",
     "worse": false
   },
-  "CN|Rate Decision|2026-09-21": {
-    "actual": "3",
-    "better": false,
-    "consensus": "3",
-    "country": "CN",
-    "date": "2026-09-21",
-    "indicator": "Rate Decision",
-    "previous": "3",
-    "unit": "%",
-    "worse": false
-  },
   "CN|Rate Decision|2026-10-20": {
     "actual": "3.0",
     "better": false,
@@ -1413,6 +1402,17 @@
     "consensus": "3.0",
     "country": "CN",
     "date": "2026-11-20",
+    "indicator": "Rate Decision",
+    "previous": "3.0",
+    "unit": "%",
+    "worse": false
+  },
+  "CN|Rate Decision|2026-12-21": {
+    "actual": "3.0",
+    "better": false,
+    "consensus": "3.0",
+    "country": "CN",
+    "date": "2026-12-21",
     "indicator": "Rate Decision",
     "previous": "3.0",
     "unit": "%",
