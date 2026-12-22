@@ -2415,9 +2415,9 @@
       "UK": {
         "driver": "Consumer Price Index (MoM)",
         "driver_dir": -1,
-        "n": 14,
-        "tone": -0.479,
-        "weight": 38.0
+        "n": 16,
+        "tone": -0.579,
+        "weight": 47.0
       },
       "US": {
         "driver": "Retail Sales Control Group",

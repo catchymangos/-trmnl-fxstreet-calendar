@@ -1385,6 +1385,17 @@
     "unit": "%",
     "worse": true
   },
+  "UK|GDP|2026-12-22": {
+    "actual": "0.6",
+    "better": false,
+    "consensus": "0.7",
+    "country": "UK",
+    "date": "2026-12-22",
+    "indicator": "GDP",
+    "previous": "0.7",
+    "unit": "%",
+    "worse": true
+  },
   "UK|GfK Consumer Confidence|2026-12-18": {
     "actual": "-22.0",
     "better": false,
@@ -1558,6 +1569,17 @@
     "date": "2026-12-15",
     "indicator": "ADP Jobs",
     "previous": "9.0",
+    "unit": "",
+    "worse": false
+  },
+  "US|ADP Jobs|2026-12-22": {
+    "actual": "4.75",
+    "better": false,
+    "consensus": "",
+    "country": "US",
+    "date": "2026-12-22",
+    "indicator": "ADP Jobs",
+    "previous": "1.25",
     "unit": "",
     "worse": false
   },
