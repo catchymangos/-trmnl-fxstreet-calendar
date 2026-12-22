@@ -593,6 +593,17 @@
     "unit": "",
     "worse": true
   },
+  "EMU|Consumer Confidence|2026-12-21": {
+    "actual": "-16.1",
+    "better": true,
+    "consensus": "-17.0",
+    "country": "EMU",
+    "date": "2026-12-21",
+    "indicator": "Consumer Confidence",
+    "previous": "-16.9",
+    "unit": "",
+    "worse": false
+  },
   "EMU|ECB Main Refinancing Operations Rate|2026-12-17": {
     "actual": "2.9",
     "better": false,
@@ -1196,6 +1207,17 @@
     "indicator": "Trade Balance",
     "previous": "-7.51",
     "unit": "$",
+    "worse": false
+  },
+  "NZ|Westpac Consumer Survey|2026-12-21": {
+    "actual": "91.4",
+    "better": false,
+    "consensus": "",
+    "country": "NZ",
+    "date": "2026-12-21",
+    "indicator": "Westpac Consumer Survey",
+    "previous": "89.5",
+    "unit": "",
     "worse": false
   },
   "RU|Rate Decision|2026-12-18": {
