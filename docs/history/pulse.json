@@ -2406,11 +2406,11 @@
         "weight": 23.6
       },
       "US": {
-        "driver": "Building Permits (MoM)",
-        "driver_dir": -1,
-        "n": 7,
-        "tone": -0.429,
-        "weight": 5.6
+        "driver": "Core Personal Consumption Expenditures (QoQ)",
+        "driver_dir": 1,
+        "n": 14,
+        "tone": 0.164,
+        "weight": 13.4
       }
     },
     "trends": {
@@ -2439,8 +2439,8 @@
         "streak": 3
       },
       "US": {
-        "dir": -1,
-        "streak": 2
+        "dir": 1,
+        "streak": 1
       }
     },
     "week": "2026-W52"
