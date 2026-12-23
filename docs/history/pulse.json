@@ -2391,6 +2391,13 @@
         "tone": 1.0,
         "weight": 0.8
       },
+      "ES": {
+        "driver": "Gross Domestic Product (QoQ)",
+        "driver_dir": 1,
+        "n": 1,
+        "tone": 1.0,
+        "weight": 3.0
+      },
       "UK": {
         "driver": "BoE Interest Rate Decision",
         "driver_dir": -1,
@@ -2420,6 +2427,10 @@
         "streak": 1
       },
       "EMU": {
+        "dir": 1,
+        "streak": 1
+      },
+      "ES": {
         "dir": 1,
         "streak": 1
       },
