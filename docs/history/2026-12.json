@@ -1121,6 +1121,17 @@
     "unit": "%",
     "worse": false
   },
+  "NZ|ANZ \u2013 Roy Morgan Consumer Confidence|2026-12-22": {
+    "actual": "95.1",
+    "better": false,
+    "consensus": "",
+    "country": "NZ",
+    "date": "2026-12-22",
+    "indicator": "ANZ \u2013 Roy Morgan Consumer Confidence",
+    "previous": "100.2",
+    "unit": "",
+    "worse": false
+  },
   "NZ|Building Permits s.a.|2026-12-01": {
     "actual": "-1.1",
     "better": false,
