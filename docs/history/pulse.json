@@ -2361,15 +2361,8 @@
     "week": "2026-W51"
   },
   "2026-W52": {
-    "date": "2026-12-23",
+    "date": "2026-12-24",
     "rows": {
-      "AU": {
-        "driver": "Employment Change s.a.",
-        "driver_dir": -1,
-        "n": 3,
-        "tone": -0.082,
-        "weight": 9.8
-      },
       "CA": {
         "driver": "Retail Sales (MoM)",
         "driver_dir": 1,
@@ -2380,9 +2373,9 @@
       "DE": {
         "driver": "Producer Price Index (MoM)",
         "driver_dir": 1,
-        "n": 5,
-        "tone": 0.467,
-        "weight": 6.0
+        "n": 3,
+        "tone": 0.636,
+        "weight": 4.4
       },
       "EMU": {
         "driver": "Consumer Confidence",
@@ -2399,25 +2392,21 @@
         "weight": 3.0
       },
       "UK": {
-        "driver": "BoE Interest Rate Decision",
+        "driver": "Gross Domestic Product (QoQ)",
         "driver_dir": -1,
-        "n": 9,
-        "tone": -0.314,
-        "weight": 23.6
+        "n": 7,
+        "tone": -0.095,
+        "weight": 17.9
       },
       "US": {
         "driver": "Core Personal Consumption Expenditures (QoQ)",
         "driver_dir": 1,
-        "n": 14,
-        "tone": 0.164,
-        "weight": 13.4
+        "n": 9,
+        "tone": 0.489,
+        "weight": 9.4
       }
     },
     "trends": {
-      "AU": {
-        "dir": 0,
-        "streak": 0
-      },
       "CA": {
         "dir": 1,
         "streak": 1
@@ -2435,8 +2424,8 @@
         "streak": 1
       },
       "UK": {
-        "dir": -1,
-        "streak": 3
+        "dir": 0,
+        "streak": 0
       },
       "US": {
         "dir": 1,
