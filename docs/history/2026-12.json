@@ -1011,6 +1011,17 @@
     "unit": "%",
     "worse": false
   },
+  "JP|CPI|2026-12-24": {
+    "actual": "3.1",
+    "better": false,
+    "consensus": "",
+    "country": "JP",
+    "date": "2026-12-24",
+    "indicator": "CPI",
+    "previous": "2.8",
+    "unit": "%",
+    "worse": true
+  },
   "JP|Current Account n.s.a.|2026-12-07": {
     "actual": "1.903",
     "better": false,
@@ -1098,6 +1109,17 @@
     "previous": "-767.2",
     "unit": "\u00a5",
     "worse": false
+  },
+  "JP|Unemployment Rate|2026-12-24": {
+    "actual": "2.5",
+    "better": false,
+    "consensus": "2.4",
+    "country": "JP",
+    "date": "2026-12-24",
+    "indicator": "Unemployment Rate",
+    "previous": "2.4",
+    "unit": "%",
+    "worse": true
   },
   "KR|GDP|2026-12-08": {
     "actual": "1.1",
